@@ -1,0 +1,2 @@
+# Preserve exact frozen-source bytes across platforms
+* -text
