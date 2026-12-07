@@ -1,0 +1,308 @@
+{
+  "passed": true,
+  "models_verified": 135,
+  "hpo_trials": 100,
+  "summary": {
+    "erm": {
+      "accuracy_pct": 77.51401871910794,
+      "worst_domain_pct": 74.11764705882354,
+      "seed_means_pct": [
+        77.41759732934943,
+        77.4729491559644,
+        77.65150967201002
+      ],
+      "domain_means_pct": [
+        76.4994086838993,
+        82.26221079691517,
+        74.11764705882354,
+        76.90742624618515,
+        77.7834008097166
+      ],
+      "ce": 0.8110497489476832,
+      "source_final_training_accuracy_pct": 94.76359049479167,
+      "max_gamma": 0.0
+    },
+    "capacity": {
+      "accuracy_pct": 77.6188717046174,
+      "worst_domain_pct": 74.20289855072464,
+      "seed_means_pct": [
+        77.61102084749328,
+        77.32759055587056,
+        77.9180037104884
+      ],
+      "domain_means_pct": [
+        76.07704004054739,
+        82.1765209940017,
+        74.20289855072464,
+        77.38216344523568,
+        78.2557354925776
+      ],
+      "ce": 0.8230460346002955,
+      "source_final_training_accuracy_pct": 94.77254231770833,
+      "max_gamma": 0.0
+    },
+    "dann_dg": {
+      "accuracy_pct": 77.56151624599556,
+      "worst_domain_pct": 73.74254049445867,
+      "seed_means_pct": [
+        77.59186003176033,
+        77.31918834049758,
+        77.7735003657288
+      ],
+      "domain_means_pct": [
+        76.31356648082446,
+        82.5364181662382,
+        73.74254049445867,
+        77.1617497456765,
+        78.05330634278003
+      ],
+      "ce": 0.8062263376013166,
+      "source_final_training_accuracy_pct": 94.725341796875,
+      "max_gamma": 0.0
+    },
+    "coral": {
+      "accuracy_pct": 77.51652653346949,
+      "worst_domain_pct": 74.4927536231884,
+      "seed_means_pct": [
+        77.37522149527348,
+        77.27656363921102,
+        77.89779446592401
+      ],
+      "domain_means_pct": [
+        76.2966717350904,
+        81.8337617823479,
+        74.4927536231884,
+        76.6531027466938,
+        78.30634278002698
+      ],
+      "ce": 0.7247960911529888,
+      "source_final_training_accuracy_pct": 94.7332763671875,
+      "max_gamma": 0.0
+    },
+    "groupdro": {
+      "accuracy_pct": 77.59540381146802,
+      "worst_domain_pct": 73.96419437340153,
+      "seed_means_pct": [
+        77.7356133511218,
+        77.28615345610793,
+        77.76444462717433
+      ],
+      "domain_means_pct": [
+        76.02635580334515,
+        82.45072836332477,
+        73.96419437340153,
+        77.19565954560869,
+        78.34008097165992
+      ],
+      "ce": 0.7856494416518637,
+      "source_final_training_accuracy_pct": 94.09688313802084,
+      "max_gamma": 0.0
+    },
+    "bottleneck": {
+      "accuracy_pct": 77.446423003306,
+      "worst_domain_pct": 74.32225063938618,
+      "seed_means_pct": [
+        77.49922311986637,
+        77.40016622581868,
+        77.43987966423292
+      ],
+      "domain_means_pct": [
+        75.89119783747256,
+        82.19365895458441,
+        74.32225063938618,
+        76.75483214649034,
+        78.0701754385965
+      ],
+      "ce": 0.799642768387571,
+      "source_final_training_accuracy_pct": 94.70194498697917,
+      "max_gamma": 0.0
+    },
+    "dame": {
+      "accuracy_pct": 77.69489161893009,
+      "worst_domain_pct": 74.78260869565217,
+      "seed_means_pct": [
+        77.81560668549452,
+        77.62518881718965,
+        77.64387935410609
+      ],
+      "domain_means_pct": [
+        75.85740834600439,
+        82.3993144815767,
+        74.78260869565217,
+        77.31434384537131,
+        78.12078272604589
+      ],
+      "ce": 0.7515794012139876,
+      "source_final_training_accuracy_pct": 94.6942138671875,
+      "max_gamma": 0.7181031107902527
+    },
+    "dame_no_feedback": {
+      "accuracy_pct": 77.58216338824221,
+      "worst_domain_pct": 74.56095481670928,
+      "seed_means_pct": [
+        77.94807837195104,
+        77.35868404984511,
+        77.43972774293046
+      ],
+      "domain_means_pct": [
+        75.4012502111843,
+        82.19365895458441,
+        74.56095481670928,
+        77.1787046456426,
+        78.57624831309042
+      ],
+      "ce": 0.7314541186184896,
+      "source_final_training_accuracy_pct": 94.635009765625,
+      "max_gamma": 0.0
+    },
+    "dame16": {
+      "accuracy_pct": 77.72130141302014,
+      "worst_domain_pct": 74.39045183290708,
+      "seed_means_pct": [
+        77.84678316696862,
+        77.592046099103,
+        77.72507497298882
+      ],
+      "domain_means_pct": [
+        75.9249873289407,
+        82.46786632390744,
+        74.39045183290708,
+        77.33129874533739,
+        78.4919028340081
+      ],
+      "ce": 0.7494135251008155,
+      "source_final_training_accuracy_pct": 94.65291341145833,
+      "max_gamma": 0.7172085046768188
+    }
+  },
+  "comparisons": {
+    "dame_minus_erm": {
+      "mean_pp": 0.18087289982214208,
+      "domain_deltas_pp": [
+        -0.642000337894914,
+        0.13710368466152517,
+        0.6649616368286464,
+        0.4069175991861666,
+        0.33738191632928605
+      ],
+      "domains_positive": 4,
+      "seed_mean_deltas_pp": [
+        0.398009356145097,
+        0.1522396612252619,
+        -0.0076303179039327595
+      ],
+      "exploratory_domain_bootstrap95": [
+        -0.25024743620523393,
+        0.5077812388667262
+      ]
+    },
+    "dame_minus_dann_dg": {
+      "mean_pp": 0.13337537293452179,
+      "domain_deltas_pp": [
+        -0.456158134820069,
+        -0.13710368466152517,
+        1.040068201193526,
+        0.15259409969481758,
+        0.06747638326585945
+      ],
+      "domains_positive": 3,
+      "seed_mean_deltas_pp": [
+        0.22374665373418703,
+        0.3060004766920743,
+        -0.1296210116226959
+      ],
+      "exploratory_domain_bootstrap95": [
+        -0.26472546472494274,
+        0.6101154604369825
+      ]
+    },
+    "dame_minus_bottleneck": {
+      "mean_pp": 0.24846861562409783,
+      "domain_deltas_pp": [
+        -0.03378949146815395,
+        0.20565552699228773,
+        0.4603580562659859,
+        0.5595116988809767,
+        0.050607287449392725
+      ],
+      "domains_positive": 4,
+      "seed_mean_deltas_pp": [
+        0.31638356562815106,
+        0.22502259137097136,
+        0.20399968987317108
+      ],
+      "exploratory_domain_bootstrap95": [
+        0.04785822379095306,
+        0.4490790074572426
+      ]
+    },
+    "dame_minus_dame_no_feedback": {
+      "mean_pp": 0.11272823068788629,
+      "domain_deltas_pp": [
+        0.456158134820069,
+        0.20565552699228773,
+        0.22165387894288457,
+        0.13563919972872468,
+        -0.45546558704453455
+      ],
+      "domains_positive": 4,
+      "seed_mean_deltas_pp": [
+        -0.13247168645651675,
+        0.2665047673445442,
+        0.2041516111756314
+      ],
+      "exploratory_domain_bootstrap95": [
+        -0.18781747103968627,
+        0.34195382623624393
+      ]
+    },
+    "dame16_minus_erm": {
+      "mean_pp": 0.20728269391219706,
+      "domain_deltas_pp": [
+        -0.5744213549586059,
+        0.20565552699228773,
+        0.27280477408354964,
+        0.4238724991522558,
+        0.7085020242914981
+      ],
+      "domains_positive": 4,
+      "seed_mean_deltas_pp": [
+        0.4291858376191904,
+        0.11909694313860576,
+        0.0735653009787951
+      ],
+      "exploratory_domain_bootstrap95": [
+        -0.21874720774625483,
+        0.5342231242083187
+      ]
+    },
+    "dame16_minus_dame": {
+      "mean_pp": 0.026409794090055023,
+      "domain_deltas_pp": [
+        0.0675789829363079,
+        0.06855184233076259,
+        -0.39215686274509665,
+        0.016954899966089197,
+        0.37112010796221206
+      ],
+      "domains_positive": 4,
+      "seed_mean_deltas_pp": [
+        0.031176481474093354,
+        -0.03314271808665614,
+        0.08119561888272786
+      ],
+      "exploratory_domain_bootstrap95": [
+        -0.20826252447253482,
+        0.23957884135780666
+      ]
+    }
+  },
+  "caveats": [
+    "Five domain units only; bootstrap intervals exploratory/unadjusted",
+    "DAME HPO8 candidates/fold vs2 per baseline; unequal HPO budget",
+    "Public custom outer dev data already observed in earlier runs; exploratory follow-up, not a new blind test",
+    "This is original-water-core DAME, not old full society architecture",
+    "BERT is fully finetuned whereas earlier7B stayed frozen; cross-backbone differences do not isolate parameter count"
+  ],
+  "source_audit_sha256": "abde0285da3d8a5c7412de46a926ef81fb8c12a5d81236f589b6315bc7525f6f"
+}

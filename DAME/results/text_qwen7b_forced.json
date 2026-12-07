@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "models_verified": 45,
+  "summary": {
+    "water": {
+      "accuracy_pct": 85.68784860404133,
+      "worst_domain_pct": 84.41844693116312,
+      "seed_means_pct": [
+        85.91667405717442,
+        85.67893011517504,
+        85.46794163977454
+      ],
+      "domain_means_pct": [
+        86.16320324379117,
+        85.19280205655528,
+        85.02983802216538,
+        84.41844693116312,
+        87.63495276653171
+      ],
+      "ce": 0.3855466096650718,
+      "peak_gamma": 0.7257090210914612,
+      "target_gamma_mean": 0.7073973298072815,
+      "target_scale_mean": 0.6260153333346049,
+      "target_kl_mean": 16.19212120672067,
+      "source_final_accuracy_pct": 89.3109130859375
+    },
+    "null": {
+      "accuracy_pct": 85.69747983536503,
+      "worst_domain_pct": 84.36758223126483,
+      "seed_means_pct": [
+        86.02750411753775,
+        85.67049073702144,
+        85.39444465153589
+      ],
+      "domain_means_pct": [
+        86.28146646392972,
+        85.29562982005142,
+        84.65473145780051,
+        84.36758223126483,
+        87.88798920377867
+      ],
+      "ce": 0.38555030797918716,
+      "peak_gamma": 0.0,
+      "target_gamma_mean": 0.0,
+      "target_scale_mean": 0.0,
+      "target_kl_mean": 6.685754462083181,
+      "source_final_accuracy_pct": 89.40409342447917
+    },
+    "rain": {
+      "accuracy_pct": 86.81415626334854,
+      "worst_domain_pct": 85.4696507290607,
+      "seed_means_pct": [
+        87.04364140082738,
+        86.90223005725596,
+        86.49659733196223
+      ],
+      "domain_means_pct": [
+        86.9572562932928,
+        86.18680377035133,
+        85.86530264279624,
+        85.4696507290607,
+        89.59176788124155
+      ],
+      "ce": 0.35014750701695757,
+      "peak_gamma": 0.6879025101661682,
+      "target_gamma_mean": 0.6488384405771891,
+      "target_scale_mean": 0.5970397233963013,
+      "target_kl_mean": 19.940329182085893,
+      "source_final_accuracy_pct": 88.19864908854167
+    }
+  },
+  "comparison": {
+    "water_minus_null_pp": -0.009631231323697548,
+    "per_domain_pp": [
+      -0.11826322013853326,
+      -0.10282776349613831,
+      0.37510656436487244,
+      0.05086469989827128,
+      -0.2530364372469599
+    ],
+    "domains_positive": 2,
+    "descriptive_domain_bootstrap_95pct": [
+      -0.16908541565342491,
+      0.18462959114918576
+    ],
+    "caution": "Five domain units, exploratory unadjusted interval; matched ablation inherits water source HPO"
+  },
+  "caveat": "Exploratory follow-up on already observed public outer domains. Rain/null inherit water HPO. Rain uses initial attention A and is not strict recurrence-only.",
+  "source_audit_sha256": "d18e442916239400a4bddc4e7066e5a3c73f37542c849384098208baf240e29e"
+}

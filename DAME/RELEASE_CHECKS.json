@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "cpu_core_tests": 4,
+  "cpu_core_tests_passed": true,
+  "syntax_checked_python_files": 89,
+  "prepared_subjects": 15,
+  "prepared_windows": 9525,
+  "all_15_prepared_data_hashes_match_frozen_reference": true,
+  "training_rerun_for_publication": false
+}

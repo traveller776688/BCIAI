@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/CodeBreathing/DMMR",
+  "revision": "5fd5e6ebf1a14d7afa1c07213a71aa97980b5b8b",
+  "sha256": {
+    "main.py": "f1b6037212b7e3e453c9cca5492651ab6b16ac0b4f8fb89e7dba721dbd2ddaa0",
+    "model.py": "6044c39436b70dd9a7e53317ada14f7ee4e60daec32dcf39266d768e3c21680e",
+    "preprocess.py": "7d4552e6c353ec1e08fc6eec6e58ee96ba303a77d68e8a950dd6c91248e98b70",
+    "train.py": "61375bb1fee042d2dac59044d0c0e7e4a3f10bbcfbf24e229d149bc1104fe1d1",
+    "test.py": "0b2e6210053470150005d64c27c46b3c2409b17957fdf42cbd6762544a426adf",
+    "Readme.md": "f1a6a9cdbcb2aea953199f595208e6e0f28ab61bacdd1ad6e08594be09c79b14",
+    "GradientReverseLayer.py": "2213695918931a26774f020891d1ef8d6746e34d428f69604f9853dfb9b34f5e"
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "Lz0|FULL|LOSO|v13b_objective_s0_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s0_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s0_seed42": {
+    "acc": 0.4027777777777778
+  },
+  "C1|FULL|LOSO|v13b_objective_s0_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s0_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s1_seed42": {
+    "acc": 0.5555555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s1_seed42": {
+    "acc": 0.5555555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s1_seed42": {
+    "acc": 0.5694444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s1_seed42": {
+    "acc": 0.5694444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s1_seed42": {
+    "acc": 0.5277777777777778
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s2_seed42": {
+    "acc": 0.375
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s2_seed42": {
+    "acc": 0.3888888888888889
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s2_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "C1|FULL|LOSO|v13b_objective_s2_seed42": {
+    "acc": 0.2916666666666667
+  },
+  "C2|FULL|LOSO|v13b_objective_s2_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s3_seed42": {
+    "acc": 0.4861111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s3_seed42": {
+    "acc": 0.4722222222222222
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s3_seed42": {
+    "acc": 0.5
+  },
+  "C1|FULL|LOSO|v13b_objective_s3_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s3_seed42": {
+    "acc": 0.4583333333333333
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s4_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s4_seed42": {
+    "acc": 0.4027777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s4_seed42": {
+    "acc": 0.375
+  },
+  "C1|FULL|LOSO|v13b_objective_s4_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s4_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s5_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s5_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s5_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s5_seed42": {
+    "acc": 0.4027777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s5_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s6_seed42": {
+    "acc": 0.6527777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s6_seed42": {
+    "acc": 0.6944444444444444
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s6_seed42": {
+    "acc": 0.6805555555555556
+  },
+  "C1|FULL|LOSO|v13b_objective_s6_seed42": {
+    "acc": 0.6805555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s6_seed42": {
+    "acc": 0.7083333333333334
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s7_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s7_seed42": {
+    "acc": 0.375
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s7_seed42": {
+    "acc": 0.3472222222222222
+  },
+  "C1|FULL|LOSO|v13b_objective_s7_seed42": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s7_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s8_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s8_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s8_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s8_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s8_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s9_seed42": {
+    "acc": 0.5416666666666666
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s9_seed42": {
+    "acc": 0.5138888888888888
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s9_seed42": {
+    "acc": 0.5416666666666666
+  },
+  "C1|FULL|LOSO|v13b_objective_s9_seed42": {
+    "acc": 0.5
+  },
+  "C2|FULL|LOSO|v13b_objective_s9_seed42": {
+    "acc": 0.5
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s10_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s10_seed42": {
+    "acc": 0.2638888888888889
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s10_seed42": {
+    "acc": 0.2777777777777778
+  },
+  "C1|FULL|LOSO|v13b_objective_s10_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s10_seed42": {
+    "acc": 0.3194444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s11_seed42": {
+    "acc": 0.5277777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s11_seed42": {
+    "acc": 0.5555555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s11_seed42": {
+    "acc": 0.5
+  },
+  "C1|FULL|LOSO|v13b_objective_s11_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "C2|FULL|LOSO|v13b_objective_s11_seed42": {
+    "acc": 0.4583333333333333
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s12_seed42": {
+    "acc": 0.4444444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s12_seed42": {
+    "acc": 0.4722222222222222
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s12_seed42": {
+    "acc": 0.4861111111111111
+  },
+  "C1|FULL|LOSO|v13b_objective_s12_seed42": {
+    "acc": 0.4305555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s12_seed42": {
+    "acc": 0.4166666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s13_seed42": {
+    "acc": 0.5138888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s13_seed42": {
+    "acc": 0.5694444444444444
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s13_seed42": {
+    "acc": 0.5416666666666666
+  },
+  "C1|FULL|LOSO|v13b_objective_s13_seed42": {
+    "acc": 0.5416666666666666
+  },
+  "C2|FULL|LOSO|v13b_objective_s13_seed42": {
+    "acc": 0.5138888888888888
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s14_seed42": {
+    "acc": 0.5416666666666666
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s14_seed42": {
+    "acc": 0.5555555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s14_seed42": {
+    "acc": 0.5277777777777778
+  },
+  "C1|FULL|LOSO|v13b_objective_s14_seed42": {
+    "acc": 0.5833333333333334
+  },
+  "C2|FULL|LOSO|v13b_objective_s14_seed42": {
+    "acc": 0.5694444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s0_seed123": {
+    "acc": 0.3611111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s0_seed123": {
+    "acc": 0.375
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s0_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "C1|FULL|LOSO|v13b_objective_s0_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s0_seed123": {
+    "acc": 0.4444444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s1_seed123": {
+    "acc": 0.5138888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s1_seed123": {
+    "acc": 0.5277777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s1_seed123": {
+    "acc": 0.5138888888888888
+  },
+  "C1|FULL|LOSO|v13b_objective_s1_seed123": {
+    "acc": 0.5555555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s1_seed123": {
+    "acc": 0.5694444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s2_seed123": {
+    "acc": 0.3611111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s2_seed123": {
+    "acc": 0.3333333333333333
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s2_seed123": {
+    "acc": 0.3472222222222222
+  },
+  "C1|FULL|LOSO|v13b_objective_s2_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s2_seed123": {
+    "acc": 0.375
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s3_seed123": {
+    "acc": 0.5138888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s3_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s3_seed123": {
+    "acc": 0.4861111111111111
+  },
+  "C1|FULL|LOSO|v13b_objective_s3_seed123": {
+    "acc": 0.5416666666666666
+  },
+  "C2|FULL|LOSO|v13b_objective_s3_seed123": {
+    "acc": 0.5277777777777778
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s4_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s4_seed123": {
+    "acc": 0.375
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s4_seed123": {
+    "acc": 0.4305555555555556
+  },
+  "C1|FULL|LOSO|v13b_objective_s4_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s4_seed123": {
+    "acc": 0.4166666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s5_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s5_seed123": {
+    "acc": 0.4305555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s5_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "C1|FULL|LOSO|v13b_objective_s5_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s5_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s6_seed123": {
+    "acc": 0.6388888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s6_seed123": {
+    "acc": 0.6666666666666666
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s6_seed123": {
+    "acc": 0.6111111111111112
+  },
+  "C1|FULL|LOSO|v13b_objective_s6_seed123": {
+    "acc": 0.6944444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s6_seed123": {
+    "acc": 0.7083333333333334
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s7_seed123": {
+    "acc": 0.4583333333333333
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s7_seed123": {
+    "acc": 0.4305555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s7_seed123": {
+    "acc": 0.3194444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s7_seed123": {
+    "acc": 0.4444444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s7_seed123": {
+    "acc": 0.4444444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s8_seed123": {
+    "acc": 0.4305555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s8_seed123": {
+    "acc": 0.4583333333333333
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s8_seed123": {
+    "acc": 0.4444444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s8_seed123": {
+    "acc": 0.4166666666666667
+  },
+  "C2|FULL|LOSO|v13b_objective_s8_seed123": {
+    "acc": 0.4027777777777778
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s9_seed123": {
+    "acc": 0.5138888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s9_seed123": {
+    "acc": 0.4861111111111111
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s9_seed123": {
+    "acc": 0.5416666666666666
+  },
+  "C1|FULL|LOSO|v13b_objective_s9_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s9_seed123": {
+    "acc": 0.4583333333333333
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s10_seed123": {
+    "acc": 0.3194444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s10_seed123": {
+    "acc": 0.3472222222222222
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s10_seed123": {
+    "acc": 0.375
+  },
+  "C1|FULL|LOSO|v13b_objective_s10_seed123": {
+    "acc": 0.3888888888888889
+  },
+  "C2|FULL|LOSO|v13b_objective_s10_seed123": {
+    "acc": 0.3888888888888889
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s11_seed123": {
+    "acc": 0.4861111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s11_seed123": {
+    "acc": 0.5
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s11_seed123": {
+    "acc": 0.5
+  },
+  "C1|FULL|LOSO|v13b_objective_s11_seed123": {
+    "acc": 0.5277777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s11_seed123": {
+    "acc": 0.5277777777777778
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s12_seed123": {
+    "acc": 0.4861111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s12_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s12_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "C1|FULL|LOSO|v13b_objective_s12_seed123": {
+    "acc": 0.4305555555555556
+  },
+  "C2|FULL|LOSO|v13b_objective_s12_seed123": {
+    "acc": 0.4166666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s13_seed123": {
+    "acc": 0.5
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s13_seed123": {
+    "acc": 0.5555555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s13_seed123": {
+    "acc": 0.5555555555555556
+  },
+  "C1|FULL|LOSO|v13b_objective_s13_seed123": {
+    "acc": 0.4861111111111111
+  },
+  "C2|FULL|LOSO|v13b_objective_s13_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s14_seed123": {
+    "acc": 0.5555555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s14_seed123": {
+    "acc": 0.5277777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s14_seed123": {
+    "acc": 0.5555555555555556
+  },
+  "C1|FULL|LOSO|v13b_objective_s14_seed123": {
+    "acc": 0.4583333333333333
+  },
+  "C2|FULL|LOSO|v13b_objective_s14_seed123": {
+    "acc": 0.4722222222222222
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s0_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s0_seed789": {
+    "acc": 0.4444444444444444
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s0_seed789": {
+    "acc": 0.4583333333333333
+  },
+  "C1|FULL|LOSO|v13b_objective_s0_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s0_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s1_seed789": {
+    "acc": 0.5416666666666666
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s1_seed789": {
+    "acc": 0.5555555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s1_seed789": {
+    "acc": 0.5416666666666666
+  },
+  "C1|FULL|LOSO|v13b_objective_s1_seed789": {
+    "acc": 0.5277777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s1_seed789": {
+    "acc": 0.5555555555555556
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s2_seed789": {
+    "acc": 0.4027777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s2_seed789": {
+    "acc": 0.4027777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s2_seed789": {
+    "acc": 0.3611111111111111
+  },
+  "C1|FULL|LOSO|v13b_objective_s2_seed789": {
+    "acc": 0.3611111111111111
+  },
+  "C2|FULL|LOSO|v13b_objective_s2_seed789": {
+    "acc": 0.375
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s3_seed789": {
+    "acc": 0.5694444444444444
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s3_seed789": {
+    "acc": 0.5
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s3_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "C1|FULL|LOSO|v13b_objective_s3_seed789": {
+    "acc": 0.5277777777777778
+  },
+  "C2|FULL|LOSO|v13b_objective_s3_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s4_seed789": {
+    "acc": 0.4027777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s4_seed789": {
+    "acc": 0.4444444444444444
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s4_seed789": {
+    "acc": 0.4583333333333333
+  },
+  "C1|FULL|LOSO|v13b_objective_s4_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s4_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s5_seed789": {
+    "acc": 0.4166666666666667
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s5_seed789": {
+    "acc": 0.4305555555555556
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s5_seed789": {
+    "acc": 0.5
+  },
+  "C1|FULL|LOSO|v13b_objective_s5_seed789": {
+    "acc": 0.5
+  },
+  "C2|FULL|LOSO|v13b_objective_s5_seed789": {
+    "acc": 0.4583333333333333
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s6_seed789": {
+    "acc": 0.6527777777777778
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s6_seed789": {
+    "acc": 0.6388888888888888
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s6_seed789": {
+    "acc": 0.6805555555555556
+  },
+  "C1|FULL|LOSO|v13b_objective_s6_seed789": {
+    "acc": 0.6666666666666666
+  },
+  "C2|FULL|LOSO|v13b_objective_s6_seed789": {
+    "acc": 0.6805555555555556
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s7_seed789": {
+    "acc": 0.3888888888888889
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s7_seed789": {
+    "acc": 0.375
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s7_seed789": {
+    "acc": 0.4027777777777778
+  },
+  "C1|FULL|LOSO|v13b_objective_s7_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "C2|FULL|LOSO|v13b_objective_s7_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s8_seed789": {
+    "acc": 0.4166666666666667
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s8_seed789": {
+    "acc": 0.4166666666666667
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s8_seed789": {
+    "acc": 0.4166666666666667
+  },
+  "C1|FULL|LOSO|v13b_objective_s8_seed789": {
+    "acc": 0.3472222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s8_seed789": {
+    "acc": 0.3333333333333333
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s9_seed789": {
+    "acc": 0.5416666666666666
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s9_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s9_seed789": {
+    "acc": 0.5
+  },
+  "C1|FULL|LOSO|v13b_objective_s9_seed789": {
+    "acc": 0.4583333333333333
+  },
+  "C2|FULL|LOSO|v13b_objective_s9_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s10_seed789": {
+    "acc": 0.2916666666666667
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s10_seed789": {
+    "acc": 0.25
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s10_seed789": {
+    "acc": 0.2916666666666667
+  },
+  "C1|FULL|LOSO|v13b_objective_s10_seed789": {
+    "acc": 0.3194444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s10_seed789": {
+    "acc": 0.3194444444444444
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s11_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s11_seed789": {
+    "acc": 0.5277777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s11_seed789": {
+    "acc": 0.5138888888888888
+  },
+  "C1|FULL|LOSO|v13b_objective_s11_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s11_seed789": {
+    "acc": 0.4166666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s12_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s12_seed789": {
+    "acc": 0.5
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s12_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "C1|FULL|LOSO|v13b_objective_s12_seed789": {
+    "acc": 0.4444444444444444
+  },
+  "C2|FULL|LOSO|v13b_objective_s12_seed789": {
+    "acc": 0.4305555555555556
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s13_seed789": {
+    "acc": 0.5972222222222222
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s13_seed789": {
+    "acc": 0.625
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s13_seed789": {
+    "acc": 0.5694444444444444
+  },
+  "C1|FULL|LOSO|v13b_objective_s13_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "C2|FULL|LOSO|v13b_objective_s13_seed789": {
+    "acc": 0.4861111111111111
+  },
+  "Lz0|FULL|LOSO|v13b_objective_s14_seed789": {
+    "acc": 0.5555555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_s14_seed789": {
+    "acc": 0.5277777777777778
+  },
+  "Lz03|FULL|LOSO|v13b_objective_s14_seed789": {
+    "acc": 0.5416666666666666
+  },
+  "C1|FULL|LOSO|v13b_objective_s14_seed789": {
+    "acc": 0.4722222222222222
+  },
+  "C2|FULL|LOSO|v13b_objective_s14_seed789": {
+    "acc": 0.4861111111111111
+  }
+}

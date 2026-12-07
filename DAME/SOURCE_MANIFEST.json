@@ -1,0 +1,916 @@
+{
+  "published": "2026-12-08",
+  "original_formula": "z[t+1]=W_mu(R+s*g_phi(z[t]))+b_mu",
+  "copied_sources": [
+    {
+      "path": "experiments/aaai_de_20261125/campaign.py",
+      "sha256": "38e66188973b364bc46a8736f0b59ec16115d03d2b65e7ca54c8ed37f803fff1"
+    },
+    {
+      "path": "experiments/strict_eeg_20261123/campaign.py",
+      "sha256": "1a2cababe62d4792fa4dc0177197f3d0acc2aabd26dcb0256d426a1ca77195cb"
+    },
+    {
+      "path": "experiments/strict_eeg_20261123/alignment_campaign.py",
+      "sha256": "4b871c8d03a69dea0b0c0fc3ea74d0901a6710722ffcf580b56e39e80077be95"
+    },
+    {
+      "path": "experiments/aaai_de_20261125/official_manifest.json",
+      "sha256": "5d67ee62b721c289b7e9f761b68f5dde67596390aef7c2b8f6dfd79558e82a7a"
+    },
+    {
+      "path": "experiments/aaai_de_20261125/data_manifest.reference.json",
+      "sha256": "5a759b9441ac65a595c761141b442478fa76669aa073e9667f82dfd19a87c192"
+    },
+    {
+      "path": "experiments/text_qwen7b/campaign.py",
+      "sha256": "98e79c154e8b9f9df2a4494a84c0e592f5fd89ed90308f189f9e8c05284ec3fb"
+    },
+    {
+      "path": "experiments/text_qwen7b/checks.py",
+      "sha256": "303f195cb029df19eea095c2bb40f6c8518572b2e2d5507b91bc8db291463a8d"
+    },
+    {
+      "path": "experiments/text_qwen7b/corpus.py",
+      "sha256": "01fd8a116b8b7642acee826835bb70a180f88eff93562aa5bc7b1ba364f9da06"
+    },
+    {
+      "path": "experiments/text_qwen7b/engine.py",
+      "sha256": "37468647fc65e3c7a6b1b3287b6a58abc6efd4059287bd6180e9cbf8308c7d55"
+    },
+    {
+      "path": "experiments/text_qwen7b/model.py",
+      "sha256": "c62febc4f4fc16f7a3b37384d1c4d9b32d3755a47669c4f89fb768505cf199e4"
+    },
+    {
+      "path": "experiments/text_bert/base_model.py",
+      "sha256": "c62febc4f4fc16f7a3b37384d1c4d9b32d3755a47669c4f89fb768505cf199e4"
+    },
+    {
+      "path": "experiments/text_bert/campaign.py",
+      "sha256": "251f2f6e201d0c83a3d2851e55f9083d4c3d7b791a45cdc8344ee8d732c89fd8"
+    },
+    {
+      "path": "experiments/text_bert/corpus.py",
+      "sha256": "01fd8a116b8b7642acee826835bb70a180f88eff93562aa5bc7b1ba364f9da06"
+    },
+    {
+      "path": "experiments/text_bert/engine.py",
+      "sha256": "a8c84fbb5c010fb19f104bc7acf5b228f5b5d7b0179be7fdec7d59d9ede1f27e"
+    },
+    {
+      "path": "experiments/text_bert/model.py",
+      "sha256": "c644c1582cdad3b462776b8c3ad0557edc0bdd5a314e6023266d28f60e503246"
+    },
+    {
+      "path": "experiments/text_qwen7b_forced/base_model.py",
+      "sha256": "c62febc4f4fc16f7a3b37384d1c4d9b32d3755a47669c4f89fb768505cf199e4"
+    },
+    {
+      "path": "experiments/text_qwen7b_forced/campaign.py",
+      "sha256": "735e13263fb7ab16a5da0fd55155907974ee407ef9e26d07655bfec4c163bcac"
+    },
+    {
+      "path": "experiments/text_qwen7b_forced/corpus.py",
+      "sha256": "01fd8a116b8b7642acee826835bb70a180f88eff93562aa5bc7b1ba364f9da06"
+    },
+    {
+      "path": "experiments/text_qwen7b_forced/engine.py",
+      "sha256": "5ecf068752c8d491f48385c6e530f37ee2acbba1d61d1021ab435509466f4b52"
+    },
+    {
+      "path": "experiments/text_qwen7b_forced/model.py",
+      "sha256": "5db8455315e24acbbfaf6c2a6591debd0173e2b74a10c72bdd623ccbc8dc8e8a"
+    },
+    {
+      "path": "legacy_eeg/analyze_v21_progress.py",
+      "sha256": "8a3501dfc608e94ce9789792daa0949d6c573aa201456ca564ab848f313f631d"
+    },
+    {
+      "path": "legacy_eeg/analyze_v5_iterations.py",
+      "sha256": "6d10e90f4b03c51cdcfff7f3469ce0e50272075704d9aee12388a1c62d84781e"
+    },
+    {
+      "path": "legacy_eeg/analyze_v5_iterations_EN.py",
+      "sha256": "3d8e5c0167f216e21a80a712231c3db9cddc3bf2af16194124fc2b81acde6369"
+    },
+    {
+      "path": "legacy_eeg/artifact_audit_fast.py",
+      "sha256": "934a7059e166f025440cc0d874d8511128b39a59ef8f6177077034f6f8a5593e"
+    },
+    {
+      "path": "legacy_eeg/compare_plv_discrimination.py",
+      "sha256": "bcf6f7520e64abdd2221add89109c73183e46a02f2f515fed7e24f092450ac33"
+    },
+    {
+      "path": "legacy_eeg/eeg_d1_bdf_preprocess.py",
+      "sha256": "554569ace290af20a805c484976a4ce147cfa1a982ad4ddd2df2f40abb6e6c40"
+    },
+    {
+      "path": "legacy_eeg/eeg_d1_deep_loader.py",
+      "sha256": "db8c09c572d319ea821ab663e093e476c6255be924ddb6383965c9b051cdf0c9"
+    },
+    {
+      "path": "legacy_eeg/eeg_d1_deep_transition.py",
+      "sha256": "58666901e1785d6c0adaf5c57141bff564faa3a2e6fef1b419b1879b61a0e1bf"
+    },
+    {
+      "path": "legacy_eeg/eeg_d2_ladder_prereg.py",
+      "sha256": "d850378d5d06ed3d2e1afef26593436753281a410bd45776a8993e0e9ff9f49c"
+    },
+    {
+      "path": "legacy_eeg/eeg_d3b_kappa_protocol.py",
+      "sha256": "18ddedfa47fd8436871f2b6d8bf21108c64bd7d40cbbaf659d35a33a1ccaba25"
+    },
+    {
+      "path": "legacy_eeg/eeg_d3c_kappa_session.py",
+      "sha256": "4dd41f14ecc76dd2b65e6a8ca210fcd1a1f4b48df2b8ca894ad808c147b1bb72"
+    },
+    {
+      "path": "legacy_eeg/eeg_d3d_kappa_deep.py",
+      "sha256": "d4fc6b1c4db61bee35eb29ace5eee45fa9777074bccd82e1c386b1241b377edf"
+    },
+    {
+      "path": "legacy_eeg/eeg_d3_kappa_control.py",
+      "sha256": "90b2ae2937b55d5f4093a742b1b02b733f4023e426dbed3551924b24d3c5d0ab"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10b_lean_transition.py",
+      "sha256": "7648b0a4edab02c54d3b7293d177281da26e0b48fb3d33ba5af6f4f76b5ed06c"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10c_onset_switch.py",
+      "sha256": "69e7612592230388da45784a9c6686346e6f7125e4352c2850fc4b9339670f83"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10d_onset_fusion.py",
+      "sha256": "bccdac87b716444855656ec16226ccb4f472394dfac9b4a88b21d1a60ee9fa76"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10e_latency_curve.py",
+      "sha256": "90efbbc6b10e7943f910357045dfdbb40a45f03fde7b532f1fb78761ec2543bc"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10f_dame_label.py",
+      "sha256": "066479a494b01bbc763a45e2a4fc517961c497cd1054aad747d0ed19c2024d56"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10g_dame_label_fix.py",
+      "sha256": "78df8f5e13c5b81d8e7cee7ad3885c18789b1175bfae842c3952224013596d48"
+    },
+    {
+      "path": "legacy_eeg/eeg_v10_reflux_transition.py",
+      "sha256": "4f98b4a877ba1c638c97983ba314acd6e5bba11b30180e8a60808b5dfc23d176"
+    },
+    {
+      "path": "legacy_eeg/eeg_v11a_dame_society.py",
+      "sha256": "c37374743314d9eebc83e7fd9e555cfa25e6e87b3306fbf0a0064f64e8913b5d"
+    },
+    {
+      "path": "legacy_eeg/eeg_v12_probe_ladder.py",
+      "sha256": "ed47cceeac854b2402849f9033979304b0d7c3d4119c63ba501bcab5785bdf98"
+    },
+    {
+      "path": "legacy_eeg/eeg_v13a_input_ablation.py",
+      "sha256": "51d3e6959ed0248b65e0f41db02240815475ccd9a6e66b2701aee9d3ca9c3196"
+    },
+    {
+      "path": "legacy_eeg/eeg_v13b_objective.py",
+      "sha256": "344d1ff82640c9e943b37aec40629f52d1e284a52e446ce186e87f175063cf36"
+    },
+    {
+      "path": "legacy_eeg/eeg_v14_iter_probe.py",
+      "sha256": "aae429da8e4395f4d5076da8b265605fb0f82b24aa9252803186d3f440f29dc8"
+    },
+    {
+      "path": "legacy_eeg/eeg_v15_edge_stability.py",
+      "sha256": "0be60de6a871e20635ad093acd825775ff306dfe2724ba77017cabb0dbbb38a3"
+    },
+    {
+      "path": "legacy_eeg/eeg_v16_unfold_iter.py",
+      "sha256": "0b5ea8a5d1785731fe848b1ed598cd6f85f7433f96aff06cef9871372ef07ea1"
+    },
+    {
+      "path": "legacy_eeg/eeg_v17_deep_pretrain.py",
+      "sha256": "4a5f4f5baa849f72e883def6e25e1563b968fd6d36160cce0b366a837fd7b064"
+    },
+    {
+      "path": "legacy_eeg/eeg_v18_emotion_anchor.py",
+      "sha256": "c7a3d873f3589dc53644924e585fb9bf40f44da7127b175ca5a9e9771e8bbe22"
+    },
+    {
+      "path": "legacy_eeg/eeg_v19_conditional_fixedpoint.py",
+      "sha256": "319e5e4f904b974e74761ce7bfbde713aa9d3e4ee895e0f9c82aaeba75c3f0e8"
+    },
+    {
+      "path": "legacy_eeg/eeg_v20_independent_benchmark.py",
+      "sha256": "e88b1622ad5c69631cc01de121a3b1c5dc8301f1b33c5d5a22cec2cf06bfca35"
+    },
+    {
+      "path": "legacy_eeg/eeg_v21_irno_refinement.py",
+      "sha256": "e6517b3b6ce3fb4e91e1d08eb4a43a019f0f2888fcd30a94d175eaa130900fad"
+    },
+    {
+      "path": "legacy_eeg/eeg_v3_experiment.py",
+      "sha256": "d165bc6bf9cbdcf1ebcb4f1bcc408dfe13e41721ea5fd05d3a4fb80016f24f65"
+    },
+    {
+      "path": "legacy_eeg/eeg_v3_raw_experiment.py",
+      "sha256": "94c3b80757b7418b2b477bacaeae6032e708cb4b2a68f09fbcbd41811b4b6cf6"
+    },
+    {
+      "path": "legacy_eeg/eeg_v4_region_experiment.py",
+      "sha256": "608da87b21fd07158a299856187651c1ce1c23846547c29b0d05852dec0c81d8"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5b_uda_experiment.py",
+      "sha256": "5aa5b38c5bd6d34d4003406a07e165665f89363d436c02aa1bd671041aa2c7d0"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5c_classic_uda.py",
+      "sha256": "6a1350ece18f1a766a8e13a5acedaeae422e334a11200178970f1e0d59d79554"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5d_pseudolabel_uda.py",
+      "sha256": "7737813bc2ae017ef6470e4eae816a298c212806029e710f134c02ebeac1f10a"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5e_within_subject.py",
+      "sha256": "d85137dced951da593c69332d1745dc8ac3c3e3c8b3a9745de4dc1283c8ea246"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5f_ablation_budget.py",
+      "sha256": "1e12ce5378a95c99ece91502c9fcdcd3db0cc0a081108f13f0bd2957f0602cf4"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5g_pipeline_fix.py",
+      "sha256": "715808a97e98e6affeed180efc34604569dc1c44c10c91d7826c914ffeb42b8a"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5h_dann_coupling.py",
+      "sha256": "f628b882168eca9fe762b060ccc0129c7beb8d8c2c50643e9b3d97cec081fd57"
+    },
+    {
+      "path": "legacy_eeg/eeg_v5_coupling_experiment.py",
+      "sha256": "5a9f022d5d3c3d65253da46e7e9aaaaee94528819d395eb7dadf48941705cb19"
+    },
+    {
+      "path": "legacy_eeg/eeg_v6_personality_experiment.py",
+      "sha256": "f56ea960c8721e6404aa77f1856bf1225a3d39cbaffd8a4d174ced15801ecb88"
+    },
+    {
+      "path": "legacy_eeg/eeg_v6_personality_society.py",
+      "sha256": "f6004bebadfa396fc0a5e4a0c36544a08e785cb168f51eb63c784ecf87a1720c"
+    },
+    {
+      "path": "legacy_eeg/eeg_v7_direct_boost.py",
+      "sha256": "5c2749249471c39bc139451413d3dbc1ec085318e22e26616d5720c079d19eae"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8b_within_sanity.py",
+      "sha256": "f32bbc9718575165eeb85c417dfacee20f62cb264e55e6e1c2179f7d400a4575"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8c_dame_sanity.py",
+      "sha256": "90c7db41889f2d41ed480164cb9a827595bc7056e68c02f85c7f34d7f444a711"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8d_tournament.py",
+      "sha256": "288cbae4909cfc6e5ea437e22285b3e5746aec3318d44f74cc973468675955c2"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8e_dame_de.py",
+      "sha256": "d1ff2a56205fc8b0c8450964b68c8b0304db3cabb54c26758e049f306cf3aa9e"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8f_de_water.py",
+      "sha256": "f9a37bba6f00e17018d3f1202dfad04429489e236d31164464ee19ede7f04d1d"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8h_dame_upgrade.py",
+      "sha256": "52f848c16a14efaa9d102e72ebf9452ad7144bae15774dc50d64e709941aab06"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8i_dame_unfreeze.py",
+      "sha256": "a711eab4abd73064cd8556a0d87b1532a9346cd92a206c197a1e543445540808"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8j_emotion_map.py",
+      "sha256": "36fb4d1a0d61e8da9ea3f0fec4172502d17ba3dc367f362b7cdfa89856b063fe"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8k_centroid_dame.py",
+      "sha256": "d587d609921d8f85598cb9c99789ff6cf6194e55cc811a8a91c0a7b7c23b4d8a"
+    },
+    {
+      "path": "legacy_eeg/eeg_v8_data_audit.py",
+      "sha256": "a34e5e05024d32e61b92601468823444b268fdad92d6088c6fd644f75e32eca4"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9b_drift_fields.py",
+      "sha256": "5227215397504459672df96d9acf9b43a1ecb686cd92280679a2f5447d90b70f"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9c_drift_ot.py",
+      "sha256": "f02113a4e051fa82e1bc46a45a75c6b087b16f9850708e8737ed7e90defc9eff"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9d_drift_align.py",
+      "sha256": "3b47a3b41f054a3105240b52c809799e847f3d362b4b0ba974c21c7f6acae492"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9e_layerdrift.py",
+      "sha256": "fd3a114321e31d5547af093034df62021300c71a740476fca21ee5a1d93ae58c"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9f_drift_dg.py",
+      "sha256": "cd3513e7ab3d8d70afe797659e8042ebbf95a4f5f54447d70e960223b66f7d76"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9g_eudynamical.py",
+      "sha256": "46878bd1bae7546256fef1a7004a8b5302501dc5609389cd68e8c42e01cdc6d6"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9h_fair_drift.py",
+      "sha256": "a28a19d8f1e2cfcb16b6c491d1d049fc27e975f276d9c7262248df6d75a50b59"
+    },
+    {
+      "path": "legacy_eeg/eeg_v9_drift_adapt.py",
+      "sha256": "7206f68873554ea406c1c73d66f6fe6665d0402eb9b29730f06ee84bf5f546c5"
+    },
+    {
+      "path": "legacy_eeg/field_fingerprint_probe.py",
+      "sha256": "d170ec0c9c21f47e5adfac78bf6d5604c3eed247ee24c53556c53eb9298374f9"
+    },
+    {
+      "path": "legacy_eeg/verify_plv_fix.py",
+      "sha256": "5396bfac6d0fa5abf0ea04597406304f5b755c7e81eae0972658cbe034208493"
+    },
+    {
+      "path": "legacy_eeg/z_invariance_probe.py",
+      "sha256": "8649c86ea1236b5f7d0e76e5806e4e04547cbaa679f1a7755ad37759400daeb9"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d1_transition_results.json",
+      "sha256": "d016404b357349016a029e5d30617f9db72a9634e2956ff2f9080b6153053775"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d2_ladder_results.json",
+      "sha256": "0a73f539b629bfc8c118682220b005ac9dd521855ab166b14a0413b09c192b60"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d3b_kappa_protocol_results.json",
+      "sha256": "e746c9e9b989a34826b4b9741a3e99ddb533ba6333fbbc46b1d2c2d3484ab047"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d3c_kappa_session_results.json",
+      "sha256": "c72f640de89e480cf3792a688fb19c1caab5909035e24588c5fc721e7dd48a4c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d3d_kappa_deep_results.json",
+      "sha256": "56ee7491755e596b46c2d075c73a549ceaebf4a081a5c0407e8b59df9f12e747"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_d3_kappa_results.json",
+      "sha256": "c5c6fc8c7e2b927cfe240e2d3e724d205ed5620073de7e8b312c53032b643a3a"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_smoke_es2_results.json",
+      "sha256": "bd6fb187d9c669aec49a8d8d1d186c8b6e63d9999eede08a7613d287746eef75"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_smoke_es_results.json",
+      "sha256": "e24f796a462b39b8b2aca880aefc5f7fc7b9dbab223bff5bf82c27331d3bba6e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10b_discr_broken_results.json",
+      "sha256": "e9cd140ad63ff6c80500df81e9db9450ad1d82becc10cc3b993b717e4af9fcd7"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10b_discr_v2_results.json",
+      "sha256": "f06b998942890bd1cfced0acc6fb573edb212b0529a2be6917294f4064b7befa"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10b_lean_transition_quick_results.json",
+      "sha256": "05ebd68c5063ae0124b17cb43ae8025454c5b9e06d3b60a2ee80a0da6bbe994c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10b_lean_transition_results.json",
+      "sha256": "cb3762fcc62e8c0d55841d355464c21ad6fb290d9dc18768ff183dcfe7bcf6ee"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10c_onset_switch_quick_results.json",
+      "sha256": "58ec89edd836780fdfd5a2d7b6a49f00ad5153c4e6655f3310ea0f8b2bbaa7c6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10c_onset_switch_results.json",
+      "sha256": "154e7f477e5ec506672e27222cf2761811a52765d3792de614f93446573e4b2b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10d_onset_fusion_quick_results.json",
+      "sha256": "fbaa14f45fe51084a7c76b1ebac99ac6993d524a473bbff2a51e133a8b2fc076"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10d_onset_fusion_results.json",
+      "sha256": "5084f49de77540afe27db32829c384dc43f5fa9b1f16acd9c90d98482abb585b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10e_latency_curve_quick_results.json",
+      "sha256": "95ab0518096bad88ded62d04947ea3cd8d687b00f8b4c301f213bda3806278fa"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10e_latency_curve_results.json",
+      "sha256": "1aeac6c4f1aafe3c19805a68bc77d12d9a231403ff3e062d27c062c22d40a51f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10e_v2plv_results.json",
+      "sha256": "94f199a8bf23212c855e1010334388c97cd9976b5c6862b99d8c021ba68ed47f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10f_dame_label_quick_results.json",
+      "sha256": "4342202d9a33b1ff699a60bae332eade2a6c8931ad3d470d93716d702da2ac0f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10f_dame_label_results.json",
+      "sha256": "a6997dd8be482bcb36d9ba6bc9b50ea6974988f39187c8942d117940b47d9e79"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10g_dame_fix_quick_results.json",
+      "sha256": "2988b74823931b899678445a94dc7bcf94da084dc13ab5c5e36fcdb4bff6095e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10h_dame_de_100ep_results.json",
+      "sha256": "8bc6e51767a2f89c356c126c1b9143a23ce8cab109ab242b4b9bb1e757a0685f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10h_dame_de_quick_results.json",
+      "sha256": "dc4a94d64408f5d184c7b5e6d8b1a25355cd1a9ad74e83938d5c174470069ef9"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10h_dame_de_results.json",
+      "sha256": "d802ef76dc3cca379770f447331280ccb56dd926a7d1b409da9ed1d2e833954f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10_reflux_transition_quick_results.json",
+      "sha256": "889eb04929485de98dbfab2e4e7783dcf52b54392f289341129598453179fc2b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v10_reflux_transition_results.json",
+      "sha256": "a50bce58f14e9efbd50f2ec64bb813e5ab987c77e569be5918d1c551a61177c7"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_quick_results.json",
+      "sha256": "3d765438a0c7f6c9a4318989f7e46f5af953c9fd6e6ee8883e537da652b3d3e1"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_results.json",
+      "sha256": "b32100b5602a5fe51e8f8fe6460db9a698e271bd842db1b14d932987564ebb38"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_v2_results.json",
+      "sha256": "03ce1c5377ee77a286da47de0d9d576faf0b00cddb3c547e9dc05efd2056359d"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_v3_results.json",
+      "sha256": "ab1754bc7ebe744f0228daa1b8d09ecf4d81035b4ccdadbe1aaa5cc3c8e728a8"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_v4_results.json",
+      "sha256": "fcaecf4453d8b1ebc8f39b9461e0cda189140c8f8b9564a1a59d094d5ec417a2"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_v5_results.json",
+      "sha256": "38d02a05077080c42e2af9f90b12ec14ccf79408018b766f785bb2b400321c30"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v11a_dame_society_v6_results.json",
+      "sha256": "a01d294ad2ac4b410d6eb2b83bceb45171612541c39b9683fc058f40fa34c709"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12b_klw10_results.json",
+      "sha256": "3017d88c3b8741b5c0c1127aa39d5e3a6e71dead58713330ef1dabb44fb44e31"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12b_klw1_results.json",
+      "sha256": "2d36950015fcd1a90605e8aca07b85d202a8604073fe81585868ff2d7af5d30f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12b_klw3_results.json",
+      "sha256": "594d13b1660b980486a6f83ef1fa9e3a4a3365ca2a68cecdd73a8402d4537452"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12b_nowater_quick_results.json",
+      "sha256": "eebf74dbdc0a0d6acbb71f839eb30be96d57b0fbed74c5831d46788613530080"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12b_nowater_results.json",
+      "sha256": "ba1da278daea9aaa3b232aeff98bc00dce30d75ecc83e90e68666af325664a31"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12_probe_quick_results.json",
+      "sha256": "2563f9e6072a32b248c8276d5d14cfec681d7525d8083fa6deb91d17d20f6483"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v12_probe_results.json",
+      "sha256": "84a5149031962d4527a4472f12eb7259e8379e0068dbe744428dea0ab4f7c46e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13a_input_results.json",
+      "sha256": "4948c7d7736957418996aa6b5d6272c77f6c106711ecda3ac983a254e3c8ee7c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13a_quick_input_results.json",
+      "sha256": "e1ea466681dba746b88ae3e1bd5c554f24868e3b57fcbdc731b1e601779a10dc"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13a_v2plv_input_results.json",
+      "sha256": "913f70581e75a57068de53f9410d6e7288878f2384f900e9a01022c08324d519"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13a_v2plv_quick_input_results.json",
+      "sha256": "52156efe01685bf51efe657aa3925e7e2e32e77b0360f4227cc693f8d6f7c5f2"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13b_objective_quick_results.json",
+      "sha256": "cc9bdd674284c81f2bad615a457588d5dc4e443d0281d983844b2d6cd72828ba"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v13b_objective_results.json",
+      "sha256": "881d484c4c1ae3467ef4b1ef0fe9eaf8835b05ede275954f81655e6cc44ec5e8"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v14_iter_probe_q_results.json",
+      "sha256": "13858a27e258a005196fba11ec97d53fd79c7f33d845ccae22c3430cee7df209"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v14_iter_probe_results.json",
+      "sha256": "1728ac4bb0c4b6f91af98eebad0972c4846c25b19313c787765884ca9436c37a"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v15_edge_results.json",
+      "sha256": "83aaf150872fc76240bd2593f3e77f721eec64e28f9dfc2551fcefce4eebf2dc"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v16_unfold_q_results.json",
+      "sha256": "838235a73519405be6f81c842fc75d2d9ebb05b3977f67f996724fe31e0aa0e0"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v16_unfold_results.json",
+      "sha256": "9d0377d241b3576f6619158391cadb710f1ac01c1ad56e4f47ebf87a3e7e456e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v17_deep_pretrain_results.json",
+      "sha256": "4d9856df119e6e5487da6869533e32c387a143065f2b09266899a886bfb1b441"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v18_anchor_q_results.json",
+      "sha256": "5906cc0039ad4047712dffe20a4aebb761f2a936ef0ded836ef0462fed2c07d1"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v18_anchor_results.json",
+      "sha256": "72e738709f9a5881f3b8f5af8374bfd98637cac75080082bb02d60b1b67d6d67"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19b_direct_seed42_3fold_results.json",
+      "sha256": "6c1b8f30dd9aec98476d8afb7040b3666f571ec44e8f6b751af5eba254c399eb"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19d_supcon_seed42_1fold_results.json",
+      "sha256": "a23dceb37a69814d1391beddc18fc14a4a588955ce66a9f9a599bee7758661c7"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19e_supcon_banded_seed42_1fold_results.json",
+      "sha256": "8dcd68660c0794bae3ce65da7f84b8ea4f7053370b84bf2053577bb0bcc0475d"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19f_supcon_banded008_seed42_1fold_results.json",
+      "sha256": "b528bbbee0e0dd6417be8ce67d99eb94d0b98ce83904e67ac98c0e035e3ee2de"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19_conditional_fixedpoint_smoke2_q_results.json",
+      "sha256": "1a835389be6c303583af3d514726a343ec5f8cc0fa58fa47c07a2cbb8c5b3af4"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19_conditional_fixedpoint_smoke_q_results.json",
+      "sha256": "5b0b4f082e4e9253b1dd0a1154acfe6907281b6313ccee2fb9433e407744e8c6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19_driven_seed42_results.json",
+      "sha256": "3435e2cc2ada0cd8a1f1aa617aa87455dcac7dd4a46b30084c9ef24001797f44"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v19_driven_smoke_q_results.json",
+      "sha256": "0d64b8fcc845386f286299fbe921adb809917ddd42480bda8e40d04e9c5fd2f1"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v20_independent_seed42_1fold_results.json",
+      "sha256": "431b89dd77f1344a1fbea75f8a375e02bd30ccbae1fa285ddd2e40f9d8952d22"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v21_irno_refinement_q_results.json",
+      "sha256": "d877a8f160b7e999f21d609712ba24340c13c5c6f6d7c7ff76c9aaa57756063b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v21_irno_refinement_results.json",
+      "sha256": "691d2e52fa5672ed6b57035311c380808d191447f34747bfb9344be81b0cfde7"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v4_ablation8b_results.json",
+      "sha256": "4b887373b079bbaa895cf33195338de552e00901bd7567ddfa031e168f91fc00"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v4_ablation8_results.json",
+      "sha256": "4850cab649a8d0558ce883246a987c8f4dacbd03441f1176ea1a0897548f4978"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v4_final_results.json",
+      "sha256": "2ec60cd084afb4acee94cf2184e219adced7f887d52305f20e85f3e91f10ac58"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v4_quick_results.json",
+      "sha256": "3efdb876edfcea4f1c7c2f2d25e3a211eeaef6e8f9baf4311f369e223eeb21c5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5buda_results.json",
+      "sha256": "f9a9a5a1fc0a37976a5849bf68d27a4fe8cfefa52ab4a2cd2416bf56c61548c2"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5b_anom_results.json",
+      "sha256": "5233d70544710b4cc093a4bf956eb361f1db9dd2264943356dd2a04caae2bec0"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5b_ceonly_results.json",
+      "sha256": "b784d451afd6b0e6ce4fb9d22e1c0ffa6d244d83dd6dd4ed753694c67254c1c6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5b_routerxsess_results.json",
+      "sha256": "2937a2465c13984ef3015564cccbf03b124791f0e9c0d37d1dcc78261684fb9b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5b_xsess_results.json",
+      "sha256": "393195b786cdaf3d5eddee3f6a682ef68a81f47a46ece38894a55428d584d794"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5c_classic_results.json",
+      "sha256": "ed13d361c8b9bbab765f78fe945fdf9ebfde645806721e192910635eafa4f876"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5c_smoke_results.json",
+      "sha256": "5ae0126a1279eb1ea7951c4245ee95ed65c4e884dc2e93b641e98c8469b0689c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5d_pseudolabel_results.json",
+      "sha256": "dfd6e9eb9ffdc60c19291dd863cef930391cfea5c15cc7285011102810cc8dc9"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5d_validate_results.json",
+      "sha256": "f6f9db9515a3cfda1be9595b012799366b78979457ba840db1f7c1121b79f361"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5e_within_results.json",
+      "sha256": "c1d003a23e36dd81bffc67792cfa2f5cb7a2088761c73d703986de7301310fc5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5f_ablation_results.json",
+      "sha256": "be2f39343933fe219703e20c3a8f910965d58e866bd087301de7907b4858a1ad"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5f_quickdann_results.json",
+      "sha256": "75f05091aaf6195ec3510ae6b5c7e91774a47a4486bc402258400c604b3c3751"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5g_pipefix_f6_results.json",
+      "sha256": "73a4655175ee027ba4003eb0e6b2fc7813f70b4af2433048ec978e78ddeb5b47"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5g_pipefix_quick_results.json",
+      "sha256": "99011639c2af3496efc19cc0aa46c344551462064befcfc0d9101d25b45c72ae"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5h_dann_coupling_quick_results.json",
+      "sha256": "db8b8d33d12dde5e95d074fa62f74d15bfc56317fc6f6a5acc6a25bf07e4f46e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5h_dann_coupling_results.json",
+      "sha256": "765e9e41c931a97d833712a5e5d792b74154cdcaa781f8a8e91e3fd7fde23ad5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_base8_results.json",
+      "sha256": "90bce6d4399f99c9ca5b330069e6d52608da3a8dd38f5caa2a93b39aed923442"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_confirm15_quick_results.json",
+      "sha256": "7e4fb15568066e4ba41c2a942889ed6d3510ee8c2bd349e7f427ea853f383498"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_confirm15_results.json",
+      "sha256": "4db039af1959a6af67fc4eef7cd69aed72a216bca92e9ae840a14c9046e22735"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_discr_fix_full_results.json",
+      "sha256": "0c08f4116cba1b72d6a218f6419972ead15f36ee3add1dc285febe07d4490c8d"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_discr_fix_results.json",
+      "sha256": "48d3fa5fac339b7ff4c9120a8260d453aa749a62e7cda7a69a7fc185f2812744"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_iter1_results.json",
+      "sha256": "4f868356f4c90787878173e256614141ea1e736c83cf6d16ab52bf3b30b75aa6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_iter2_results.json",
+      "sha256": "59fcb37ebd282deede241fd76aff311d238cbb4deb9af9cbf2269af619672488"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_iter3_results.json",
+      "sha256": "7066534b6bc3ee2b65ed9f27a49176f6f51666d7a97f3afa4798a90f7776ef44"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_iter4_results.json",
+      "sha256": "1603c59390e694c0fff8450a3d0ba102bb282fdda9ba87d9a70acb48ccc6bdb1"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_mod15_results.json",
+      "sha256": "ff44379f08c68b2078472a8d7cd63c4e08d21ba47424765875ba03d09b0142a5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_modedge_results.json",
+      "sha256": "d91463092787b02558afa168097ea219fbb539a51cf7c5063db364bf5dd46bee"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_mod_results.json",
+      "sha256": "146429524b49379cf810ddea3cf0d7cb79dee7340c5e271c4b8aaa79070bbfa2"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_router_loso_results.json",
+      "sha256": "9e75d9874043ee1b89d807463b83a6334a3c4bac97709b347e749d48da3b4ec7"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_router_xsess_results.json",
+      "sha256": "5e7947963010f03515cb4dbf4d0db3c9de3ab1a0f6cb58a6c4ac61523080f5e6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_xsession3s_results.json",
+      "sha256": "fcda2bb6f246dcb185cf11930e09753795520209a2fb0d827629b44ddc3dba79"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_xsession_nowater_results.json",
+      "sha256": "b8b0562c7d628c97fcf85731cdb31c1ee2315eb5e5f128fd80560ccdf989757c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v5_xsession_results.json",
+      "sha256": "9929b376354b617645af6b46cc6b63516c4871dda5bc49df609911a5523ffdf5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v6p_results.json",
+      "sha256": "dc825a2031e233b6c3e55c03af7c2e4adf4d5bc32a89acceaecd09a4c5d9aeda"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v7_directboost_results.json",
+      "sha256": "cd3f0be9f6414f6946f2b2320e05cadcc408180775b8efc237449451744431f5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v7_screen_results.json",
+      "sha256": "c014a234c448b064b7a65d09f50c5e93557c58b7f66e0bdeeb871d082a4f5da5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v7_smoke_results.json",
+      "sha256": "e58670674a177a7d85fd703ff35599dba0798477c88fd4ab482525df3414a994"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8b_sanity_full_results.json",
+      "sha256": "bc3c8cd2af2fae9c5a1794faf3757d2fc41d8503154238e6c2a8dec58df90180"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8b_sanity_quick_results.json",
+      "sha256": "dd38b99738e6a8773e7893e93c8b4881b81455025d20c22579d5947ed348fcb9"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8c_dame_sanity_full_results.json",
+      "sha256": "327dadcb0620b4c483df5967a0b2d4a37111e161a68acf24d58322e7998d6ee9"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8c_dame_sanity_quick_results.json",
+      "sha256": "954bf1e0af0633b1af936814dea0e6cf3a47c0f0f2ad8653d3276e07a02b7836"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8d_tournament_full_results.json",
+      "sha256": "260f95d8b87a68ca1c5067c75bbd3b4ea1d24b13032ede90db28d10ef60e5903"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8d_tournament_quick_results.json",
+      "sha256": "389076228d88b542b7ac48a076e6328a4200cd062b2b9e4420509a4852887138"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8e_dame_de_full_results.json",
+      "sha256": "7a858b27fe2fff5e530823144eaffc1109fb743eabc33e13e66ba4b94cb494b8"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8e_dame_de_quick_results.json",
+      "sha256": "0c3f82a1b431aba6897d369f59b14be78b2522517d80a0b41098c50f7a6085e4"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8f_de_water_full_results.json",
+      "sha256": "d31a719751801e47c15bf7e79f053e00a63c1990bb3170231cdde0c69fda5133"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8f_de_water_quick_results.json",
+      "sha256": "01907573fe07a8e2070b305a95f98b2cd1bcdd85bc48b5fe7a150f4f09ec6545"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8h_dame_upgrade_full_results.json",
+      "sha256": "2e64a9e68a3aa3239c4188153048120ddc29fd6c30c2a355a70cf441bc770cc3"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8h_dame_upgrade_quick_results.json",
+      "sha256": "0206d19d03bf3d7cdfbd3e332bf3bcc00197320c07cf9efe6ff45025429cd64d"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8i_dame_unfreeze_quick_results.json",
+      "sha256": "69de234b70d8b722412e0adf850f0c63d5240edf2b31a3d1361237e1fc8bde93"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8j_emotion_map_quick_results.json",
+      "sha256": "6131dcf4934360ed7a846db2551f2f89d658f26323d1a0507f920d806fc164e3"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8j_emotion_map_results.json",
+      "sha256": "a1a67c920099edaf154d0d1cf09b88f8ceb88f03001b49d31c0b69b0b457d63e"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8k_centroid_dame_quick_results.json",
+      "sha256": "37cf5db8c1e2537c7689362d5fd1e81fea1c1560227961e6dbeba3a0b9f2d5a1"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v8k_centroid_dame_results.json",
+      "sha256": "80681556e7d4b1603482655a065166b7567728f29ec36b59f2f769b22fc92b1f"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9b_drift_quick_results.json",
+      "sha256": "1eaf25849f6958694ac235b532a4e1512005f985c494aa2a0422ade21e1fc71b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9c_drift_ot_quick_results.json",
+      "sha256": "8682a59f56209f5f243915eb6ee202703583fb974cb227ace734a23803111a5c"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9c_drift_ot_results.json",
+      "sha256": "dd1bc54c6031d9ebd1a9e93bb19c81f6f508399a4ab28697a4f54c576d468c46"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9d_drift_align_quick_results.json",
+      "sha256": "793cc2dfd935fdb85afa70ab8d7a4ca89641c0fed08e721b20c7e20d15fc296b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9d_drift_align_results.json",
+      "sha256": "fbc96813bc20a4d37103cb75e0d5b423e08e2eb95d81368c9ad2fa5ecc25e953"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9e_layerdrift_quick_results.json",
+      "sha256": "94a710c7d057c3212b8e681849009480d124d9454bb37f7b508a841b0f43edf6"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9e_layerdrift_results.json",
+      "sha256": "66e5dd55221a1af707bf0b8c8bf5856fdd7522d018e1de834ea25c23d425016b"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9f_drift_dg_results.json",
+      "sha256": "eef7a592b0f7962debbfefa7346f922ed043abc62585a909df9f2e5ebc8fb3ba"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9g_eudynamical_quick_results.json",
+      "sha256": "3469457e8f56f74eac66db0b8010510ef26b165fe08896b940b6b9b1c73f9406"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9g_eudynamical_results.json",
+      "sha256": "bca3e333e1a3fb66ef368064e8971108d577dc562a29d8c3ab88cb7e26528ef0"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9h_fair_drift_quick_results.json",
+      "sha256": "7066d7fe15985a8ca13eb02dd28b02211cb64c28f6eba88aabefa32cd8c5d7e5"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9h_fair_drift_results.json",
+      "sha256": "9eba2ba842abe400ef70fbf16367f27c4076e72df64961ecbd66cc5cf5a4bad8"
+    },
+    {
+      "path": "legacy_eeg/results/eeg_v9_drift_quick_results.json",
+      "sha256": "3c9b8800cbb288289ed1a1738143e5d850456d04aed23819aa0a43d04062dfa6"
+    },
+    {
+      "path": "legacy_eeg/docs/experiment_journal_v19_v20.md",
+      "sha256": "46258fcbdf1b3360ded87e2ddc2071ae06657e411f1ac21877e5a3b017ca571f"
+    },
+    {
+      "path": "legacy_eeg/docs/experiment_journal_v21.md",
+      "sha256": "27fb3f57c78a5d4fe80cdb0d42351852259677c490f7559afc5b60ae6ed1bc18"
+    },
+    {
+      "path": "legacy_eeg/docs/四大项目全景_20260913.md",
+      "sha256": "ac22c1bb8ecff69f9b9cc5811186676a35bac4d1154a426b60e8fb66d89e4bfe"
+    }
+  ],
+  "third_party": "DMMR dependencies downloaded on demand, not committed",
+  "datasets_and_weights_included": false
+}

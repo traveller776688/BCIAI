@@ -1,0 +1,26 @@
+{
+  "v11a_dame_society_quick_dame-society_n2_s0_seed42": {
+    "acc": 0.375,
+    "mem_norm": 0.1754707396030426
+  },
+  "v11a_dame_society_quick_dame-soc-nocomm_n2_s0_seed42": {
+    "acc": 0.2916666567325592,
+    "mem_norm": 0.15807196497917175
+  },
+  "v11a_dame_society_quick_dame-soc-nomem_n2_s0_seed42": {
+    "acc": 0.3472222089767456,
+    "mem_norm": 0.24434024095535278
+  },
+  "v11a_dame_society_quick_dame-society_n2_s1_seed42": {
+    "acc": 0.5277777910232544,
+    "mem_norm": 0.17699778079986572
+  },
+  "v11a_dame_society_quick_dame-soc-nocomm_n2_s1_seed42": {
+    "acc": 0.5277777910232544,
+    "mem_norm": 0.16020053625106812
+  },
+  "v11a_dame_society_quick_dame-soc-nomem_n2_s1_seed42": {
+    "acc": 0.6527777910232544,
+    "mem_norm": 0.24478335678577423
+  }
+}

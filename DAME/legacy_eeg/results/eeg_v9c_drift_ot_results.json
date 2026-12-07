@@ -1,0 +1,902 @@
+{
+  "v9c_drift_ot_noadapt_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.4722222089767456,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.05328194051980972,
+    "delta_norm": 4.451396942138672,
+    "mmd0": 0.0,
+    "mmdT": 0.02587646245956421,
+    "vnorm": 0.4789562225341797,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.59375,
+    "alpha": -0.09195104241371155,
+    "delta_norm": 8.23133373260498,
+    "mmd0": 0.02587646245956421,
+    "mmdT": 0.036933064460754395,
+    "vnorm": 0.534669816493988,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.65625,
+    "alpha": -0.14967091381549835,
+    "delta_norm": 5.066119194030762,
+    "mmd0": 0.036933064460754395,
+    "mmdT": 0.03199130296707153,
+    "vnorm": 0.5180138945579529,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.1853235363960266,
+    "delta_norm": 4.933093547821045,
+    "mmd0": 0.03199130296707153,
+    "mmdT": 0.03936642408370972,
+    "vnorm": 0.5033969879150391,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s0_seed42_shot10": {
+    "zero_shot": 0.4722222089767456,
+    "src_before": 1.0,
+    "acc": 0.71875,
+    "src_after": 0.7916666865348816,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.5,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_ce-reg_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.46875,
+    "alpha": -0.05377693474292755,
+    "delta_norm": 5.269952297210693,
+    "mmd0": 0.0,
+    "mmdT": 0.029468953609466553,
+    "vnorm": 0.46416741609573364,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.625,
+    "alpha": -0.09791386127471924,
+    "delta_norm": 6.452706336975098,
+    "mmd0": 0.029468953609466553,
+    "mmdT": 0.03613013029098511,
+    "vnorm": 0.46485379338264465,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-cc_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.71875,
+    "alpha": -0.1468704789876938,
+    "delta_norm": 4.936154842376709,
+    "mmd0": 0.03613013029098511,
+    "mmdT": 0.033659517765045166,
+    "vnorm": 0.4703684449195862,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-norepel_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.71875,
+    "alpha": -0.17593339085578918,
+    "delta_norm": 4.377642631530762,
+    "mmd0": 0.033659517765045166,
+    "mmdT": 0.03856027126312256,
+    "vnorm": 0.4510350227355957,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_finetune-all_n15_s1_seed42_shot10": {
+    "zero_shot": 0.5,
+    "src_before": 0.9444444179534912,
+    "acc": 0.8125,
+    "src_after": 0.4861111044883728,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.3611111044883728,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.34375,
+    "alpha": 0.05252484604716301,
+    "delta_norm": 4.27740478515625,
+    "mmd0": 0.0,
+    "mmdT": 0.06138014793395996,
+    "vnorm": 0.37783724069595337,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.46875,
+    "alpha": 0.10083373636007309,
+    "delta_norm": 5.7356953620910645,
+    "mmd0": 0.06138014793395996,
+    "mmdT": 0.06865823268890381,
+    "vnorm": 0.4014098644256592,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.3125,
+    "alpha": 0.15057697892189026,
+    "delta_norm": 4.219006538391113,
+    "mmd0": 0.06865823268890381,
+    "mmdT": 0.06660115718841553,
+    "vnorm": 0.3823942244052887,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.28125,
+    "alpha": 0.19132095575332642,
+    "delta_norm": 3.826512098312378,
+    "mmd0": 0.06660115718841553,
+    "mmdT": 0.06704866886138916,
+    "vnorm": 0.3552732467651367,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s2_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 1.0,
+    "acc": 0.53125,
+    "src_after": 0.7777777910232544,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.5416666865348816,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_ce-reg_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.59375,
+    "alpha": -0.054245635867118835,
+    "delta_norm": 4.8900651931762695,
+    "mmd0": 0.0,
+    "mmdT": 0.029875755310058594,
+    "vnorm": 0.521895170211792,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.6875,
+    "alpha": -0.10361398756504059,
+    "delta_norm": 6.840612888336182,
+    "mmd0": 0.029875755310058594,
+    "mmdT": 0.03954207897186279,
+    "vnorm": 0.5422520041465759,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-cc_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.65625,
+    "alpha": -0.1542464941740036,
+    "delta_norm": 5.600778102874756,
+    "mmd0": 0.03954207897186279,
+    "mmdT": 0.03738689422607422,
+    "vnorm": 0.556306004524231,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-norepel_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.71875,
+    "alpha": -0.1812860071659088,
+    "delta_norm": 4.7609171867370605,
+    "mmd0": 0.03738689422607422,
+    "mmdT": 0.04376220703125,
+    "vnorm": 0.5161647796630859,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_finetune-all_n15_s3_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 0.9444444179534912,
+    "acc": 0.8125,
+    "src_after": 0.5138888955116272,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.3472222089767456,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_ce-reg_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.40625,
+    "alpha": 0.05299229174852371,
+    "delta_norm": 2.543355703353882,
+    "mmd0": 0.0,
+    "mmdT": 0.0760197639465332,
+    "vnorm": 0.2573666572570801,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.4375,
+    "alpha": 0.09401950240135193,
+    "delta_norm": 3.191728353500366,
+    "mmd0": 0.0760197639465332,
+    "mmdT": 0.07717901468276978,
+    "vnorm": 0.2641375660896301,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-cc_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.40625,
+    "alpha": 0.14814899861812592,
+    "delta_norm": 2.30519962310791,
+    "mmd0": 0.07717901468276978,
+    "mmdT": 0.07764202356338501,
+    "vnorm": 0.25676995515823364,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-norepel_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.4375,
+    "alpha": 0.17825478315353394,
+    "delta_norm": 2.3883941173553467,
+    "mmd0": 0.07764202356338501,
+    "mmdT": 0.07869124412536621,
+    "vnorm": 0.2514239549636841,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_finetune-all_n15_s4_seed42_shot10": {
+    "zero_shot": 0.3472222089767456,
+    "src_before": 0.9722222089767456,
+    "acc": 0.46875,
+    "src_after": 0.7083333134651184,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.4861111044883728,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.375,
+    "alpha": 0.055593885481357574,
+    "delta_norm": 4.18672513961792,
+    "mmd0": 0.0,
+    "mmdT": 0.05125284194946289,
+    "vnorm": 0.4114931523799896,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.5,
+    "alpha": 0.09850849956274033,
+    "delta_norm": 7.053596496582031,
+    "mmd0": 0.05125284194946289,
+    "mmdT": 0.05531299114227295,
+    "vnorm": 0.427104115486145,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": 0.14889858663082123,
+    "delta_norm": 5.440006256103516,
+    "mmd0": 0.05531299114227295,
+    "mmdT": 0.04538750648498535,
+    "vnorm": 0.44344252347946167,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.46875,
+    "alpha": 0.17827108502388,
+    "delta_norm": 4.835845470428467,
+    "mmd0": 0.04538750648498535,
+    "mmdT": 0.049776673316955566,
+    "vnorm": 0.4250856935977936,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s5_seed42_shot10": {
+    "zero_shot": 0.4861111044883728,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "src_after": 0.75,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.6944444179534912,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.625,
+    "alpha": -0.05579512193799019,
+    "delta_norm": 5.649545192718506,
+    "mmd0": 0.0,
+    "mmdT": 0.013740241527557373,
+    "vnorm": 0.5708651542663574,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.09583061188459396,
+    "delta_norm": 7.806662082672119,
+    "mmd0": 0.013740241527557373,
+    "mmdT": 0.017109215259552002,
+    "vnorm": 0.5814395546913147,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.59375,
+    "alpha": -0.14411284029483795,
+    "delta_norm": 7.2071099281311035,
+    "mmd0": 0.017109215259552002,
+    "mmdT": 0.015331447124481201,
+    "vnorm": 0.6736910343170166,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.17543117702007294,
+    "delta_norm": 6.437747955322266,
+    "mmd0": 0.015331447124481201,
+    "mmdT": 0.016798198223114014,
+    "vnorm": 0.6664541959762573,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s6_seed42_shot10": {
+    "zero_shot": 0.6944444179534912,
+    "src_before": 1.0,
+    "acc": 0.65625,
+    "src_after": 0.6388888955116272,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.3611111044883728,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_ce-reg_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.1875,
+    "alpha": -0.054094329476356506,
+    "delta_norm": 4.903550624847412,
+    "mmd0": 0.0,
+    "mmdT": 0.03342556953430176,
+    "vnorm": 0.5158920288085938,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.40625,
+    "alpha": -0.089758962392807,
+    "delta_norm": 7.645613193511963,
+    "mmd0": 0.03342556953430176,
+    "mmdT": 0.03806227445602417,
+    "vnorm": 0.5142055749893188,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-cc_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.59375,
+    "alpha": -0.13718737661838531,
+    "delta_norm": 6.061196804046631,
+    "mmd0": 0.03806227445602417,
+    "mmdT": 0.03180056810379028,
+    "vnorm": 0.5190560817718506,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_drift-norepel_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.59375,
+    "alpha": -0.17007987201213837,
+    "delta_norm": 5.564647674560547,
+    "mmd0": 0.03180056810379028,
+    "mmdT": 0.036161601543426514,
+    "vnorm": 0.5054154396057129,
+    "src_after": 0.9444444179534912
+  },
+  "v9c_drift_ot_finetune-all_n15_s7_seed42_shot10": {
+    "zero_shot": 0.3611111044883728,
+    "src_before": 0.9444444179534912,
+    "acc": 0.6875,
+    "src_after": 0.5833333134651184,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.4305555522441864,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_ce-reg_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.40625,
+    "alpha": 0.05376368388533592,
+    "delta_norm": 7.695003509521484,
+    "mmd0": 0.0,
+    "mmdT": 0.02494525909423828,
+    "vnorm": 0.6709429025650024,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.40625,
+    "alpha": 0.09489233046770096,
+    "delta_norm": 13.005255699157715,
+    "mmd0": 0.02494525909423828,
+    "mmdT": 0.04148900508880615,
+    "vnorm": 0.7752145528793335,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-cc_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.46875,
+    "alpha": 0.14226263761520386,
+    "delta_norm": 9.973950386047363,
+    "mmd0": 0.04148900508880615,
+    "mmdT": 0.039783358573913574,
+    "vnorm": 0.8525731563568115,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-norepel_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.46875,
+    "alpha": 0.19165417551994324,
+    "delta_norm": 7.428977966308594,
+    "mmd0": 0.039783358573913574,
+    "mmdT": 0.030896425247192383,
+    "vnorm": 0.7662298679351807,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_finetune-all_n15_s8_seed42_shot10": {
+    "zero_shot": 0.4305555522441864,
+    "src_before": 0.9722222089767456,
+    "acc": 0.65625,
+    "src_after": 0.5833333134651184,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.4444444477558136,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9583333134651184
+  },
+  "v9c_drift_ot_ce-reg_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.40625,
+    "alpha": -0.05454201623797417,
+    "delta_norm": 5.507906436920166,
+    "mmd0": 0.0,
+    "mmdT": 0.039224207401275635,
+    "vnorm": 0.46804001927375793,
+    "src_after": 0.9583333134651184
+  },
+  "v9c_drift_ot_drift_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.46875,
+    "alpha": -0.09536921977996826,
+    "delta_norm": 8.248784065246582,
+    "mmd0": 0.039224207401275635,
+    "mmdT": 0.04489874839782715,
+    "vnorm": 0.5012545585632324,
+    "src_after": 0.9583333134651184
+  },
+  "v9c_drift_ot_drift-cc_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.5,
+    "alpha": -0.14659477770328522,
+    "delta_norm": 5.578037738800049,
+    "mmd0": 0.04489874839782715,
+    "mmdT": 0.03811049461364746,
+    "vnorm": 0.5021306276321411,
+    "src_after": 0.9583333134651184
+  },
+  "v9c_drift_ot_drift-norepel_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.4375,
+    "alpha": -0.17756351828575134,
+    "delta_norm": 5.242125034332275,
+    "mmd0": 0.03811049461364746,
+    "mmdT": 0.04287666082382202,
+    "vnorm": 0.4835985600948334,
+    "src_after": 0.9583333134651184
+  },
+  "v9c_drift_ot_finetune-all_n15_s9_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 0.9583333134651184,
+    "acc": 0.6875,
+    "src_after": 0.5833333134651184,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.2777777910232544,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_ce-reg_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.25,
+    "alpha": 0.05354725196957588,
+    "delta_norm": 5.653384685516357,
+    "mmd0": 0.0,
+    "mmdT": 0.04800218343734741,
+    "vnorm": 0.5987740755081177,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.3125,
+    "alpha": 0.10066875070333481,
+    "delta_norm": 11.753539085388184,
+    "mmd0": 0.04800218343734741,
+    "mmdT": 0.06936955451965332,
+    "vnorm": 0.6863817572593689,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-cc_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.375,
+    "alpha": 0.16186413168907166,
+    "delta_norm": 7.421639919281006,
+    "mmd0": 0.06936955451965332,
+    "mmdT": 0.056154072284698486,
+    "vnorm": 0.690374493598938,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_drift-norepel_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.40625,
+    "alpha": 0.20427076518535614,
+    "delta_norm": 6.490729808807373,
+    "mmd0": 0.056154072284698486,
+    "mmdT": 0.05210655927658081,
+    "vnorm": 0.6290236711502075,
+    "src_after": 0.9722222089767456
+  },
+  "v9c_drift_ot_finetune-all_n15_s10_seed42_shot10": {
+    "zero_shot": 0.2777777910232544,
+    "src_before": 0.9722222089767456,
+    "acc": 0.5625,
+    "src_after": 0.625,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.5277777910232544,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_ce-reg_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.5,
+    "alpha": -0.05374440923333168,
+    "delta_norm": 5.059085369110107,
+    "mmd0": 0.0,
+    "mmdT": 0.05268526077270508,
+    "vnorm": 0.3537645936012268,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.4375,
+    "alpha": -0.10372578352689743,
+    "delta_norm": 6.835949897766113,
+    "mmd0": 0.05268526077270508,
+    "mmdT": 0.05628049373626709,
+    "vnorm": 0.36451056599617004,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift-cc_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.4375,
+    "alpha": -0.14797548949718475,
+    "delta_norm": 5.3867387771606445,
+    "mmd0": 0.05628049373626709,
+    "mmdT": 0.05561637878417969,
+    "vnorm": 0.368828147649765,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift-norepel_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.4375,
+    "alpha": -0.18354234099388123,
+    "delta_norm": 5.119653224945068,
+    "mmd0": 0.05561637878417969,
+    "mmdT": 0.06362295150756836,
+    "vnorm": 0.36792200803756714,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_finetune-all_n15_s11_seed42_shot10": {
+    "zero_shot": 0.5277777910232544,
+    "src_before": 0.9861111044883728,
+    "acc": 0.40625,
+    "src_after": 0.5972222089767456,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.4444444477558136,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.05392947047948837,
+    "delta_norm": 6.585729122161865,
+    "mmd0": 0.0,
+    "mmdT": 0.028323352336883545,
+    "vnorm": 0.608562171459198,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.5625,
+    "alpha": -0.10367921739816666,
+    "delta_norm": 11.529054641723633,
+    "mmd0": 0.028323352336883545,
+    "mmdT": 0.04315030574798584,
+    "vnorm": 0.6818732619285583,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.65625,
+    "alpha": -0.15382753312587738,
+    "delta_norm": 7.796712398529053,
+    "mmd0": 0.04315030574798584,
+    "mmdT": 0.034339845180511475,
+    "vnorm": 0.6620965600013733,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.6875,
+    "alpha": -0.19339080154895782,
+    "delta_norm": 6.020945072174072,
+    "mmd0": 0.034339845180511475,
+    "mmdT": 0.03896594047546387,
+    "vnorm": 0.6167604923248291,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s12_seed42_shot10": {
+    "zero_shot": 0.4444444477558136,
+    "src_before": 1.0,
+    "acc": 0.65625,
+    "src_after": 0.7083333134651184,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.5416666865348816,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_ce-reg_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.5,
+    "alpha": -0.05589006841182709,
+    "delta_norm": 3.6893470287323,
+    "mmd0": 0.0,
+    "mmdT": 0.028351545333862305,
+    "vnorm": 0.5042644143104553,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.4375,
+    "alpha": -0.09969247132539749,
+    "delta_norm": 6.060888767242432,
+    "mmd0": 0.028351545333862305,
+    "mmdT": 0.03687041997909546,
+    "vnorm": 0.5066771507263184,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-cc_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.46875,
+    "alpha": -0.14549961686134338,
+    "delta_norm": 4.916190147399902,
+    "mmd0": 0.03687041997909546,
+    "mmdT": 0.03433901071548462,
+    "vnorm": 0.5206915140151978,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_drift-norepel_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.4375,
+    "alpha": -0.17525237798690796,
+    "delta_norm": 4.631446361541748,
+    "mmd0": 0.03433901071548462,
+    "mmdT": 0.03766500949859619,
+    "vnorm": 0.5100708603858948,
+    "src_after": 1.0
+  },
+  "v9c_drift_ot_finetune-all_n15_s13_seed42_shot10": {
+    "zero_shot": 0.5416666865348816,
+    "src_before": 1.0,
+    "acc": 0.65625,
+    "src_after": 0.7361111044883728,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  },
+  "v9c_drift_ot_noadapt_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.5972222089767456,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_ce-reg_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.71875,
+    "alpha": -0.054268527776002884,
+    "delta_norm": 5.045976638793945,
+    "mmd0": 0.0,
+    "mmdT": 0.017927885055541992,
+    "vnorm": 0.528420090675354,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.6875,
+    "alpha": -0.10118348896503448,
+    "delta_norm": 7.571018218994141,
+    "mmd0": 0.017927885055541992,
+    "mmdT": 0.029190897941589355,
+    "vnorm": 0.5574207901954651,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift-cc_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.75,
+    "alpha": -0.1444697082042694,
+    "delta_norm": 5.925271511077881,
+    "mmd0": 0.029190897941589355,
+    "mmdT": 0.023002028465270996,
+    "vnorm": 0.5905914306640625,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_drift-norepel_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.8125,
+    "alpha": -0.17263229191303253,
+    "delta_norm": 4.9448323249816895,
+    "mmd0": 0.023002028465270996,
+    "mmdT": 0.02487802505493164,
+    "vnorm": 0.5680700540542603,
+    "src_after": 0.9861111044883728
+  },
+  "v9c_drift_ot_finetune-all_n15_s14_seed42_shot10": {
+    "zero_shot": 0.5972222089767456,
+    "src_before": 0.9861111044883728,
+    "acc": 0.84375,
+    "src_after": 0.5972222089767456,
+    "alpha": 0.0,
+    "delta_norm": 0.0
+  }
+}

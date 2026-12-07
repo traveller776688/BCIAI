@@ -1,0 +1,18 @@
+{
+  "DAME-C5_dame_s0_seed42": 0.2950257360935211,
+  "DAME-C5_dame_s1_seed42": 0.2692967355251312,
+  "C5-NoPred_dame_s0_seed42": 0.27787306904792786,
+  "C5-NoPred_dame_s1_seed42": 0.27272728085517883,
+  "C5-NoPredNoMutual_dame_s0_seed42": 0.27272728085517883,
+  "C5-NoPredNoMutual_dame_s1_seed42": 0.32418525218963623,
+  "C5-NoMutual_dame_s0_seed42": 0.27358490228652954,
+  "C5-NoMutual_dame_s1_seed42": 0.27358490228652954,
+  "C5-NoWater_dame_s0_seed42": 0.27272728085517883,
+  "C5-NoWater_dame_s1_seed42": 0.294168084859848,
+  "C5-NoReflux_dame_s0_seed42": 0.2907375693321228,
+  "C5-NoReflux_dame_s1_seed42": 0.289022296667099,
+  "C5-Base_dame_s0_seed42": 0.22469982504844666,
+  "C5-Base_dame_s1_seed42": 0.27358490228652954,
+  "C5-NoCoupling_dame_s0_seed42": 0.27272728085517883,
+  "C5-NoCoupling_dame_s1_seed42": 0.25557461380958557
+}

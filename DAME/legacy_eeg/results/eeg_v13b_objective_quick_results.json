@@ -1,0 +1,32 @@
+{
+  "Lz0|FULL|LOSO|v13b_objective_quick_s0_seed42": {
+    "acc": 0.3055555555555556
+  },
+  "Lz01|FULL|LOSO|v13b_objective_quick_s0_seed42": {
+    "acc": 0.3333333333333333
+  },
+  "Lz03|FULL|LOSO|v13b_objective_quick_s0_seed42": {
+    "acc": 0.375
+  },
+  "C1|FULL|LOSO|v13b_objective_quick_s0_seed42": {
+    "acc": 0.2916666666666667
+  },
+  "C2|FULL|LOSO|v13b_objective_quick_s0_seed42": {
+    "acc": 0.2916666666666667
+  },
+  "Lz0|FULL|LOSO|v13b_objective_quick_s1_seed42": {
+    "acc": 0.4583333333333333
+  },
+  "Lz01|FULL|LOSO|v13b_objective_quick_s1_seed42": {
+    "acc": 0.4861111111111111
+  },
+  "Lz03|FULL|LOSO|v13b_objective_quick_s1_seed42": {
+    "acc": 0.4583333333333333
+  },
+  "C1|FULL|LOSO|v13b_objective_quick_s1_seed42": {
+    "acc": 0.3611111111111111
+  },
+  "C2|FULL|LOSO|v13b_objective_quick_s1_seed42": {
+    "acc": 0.3611111111111111
+  }
+}

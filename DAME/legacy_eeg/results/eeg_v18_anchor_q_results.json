@@ -1,0 +1,26 @@
+{
+  "v18_base_s0_seed42": {
+    "acc": 0.27444252371788025,
+    "collapse": 0.9764184951782227,
+    "emo_probe": 0.5617495711835334,
+    "subj_probe": NaN
+  },
+  "v18_anchor05_s0_seed42": {
+    "acc": 0.27701544761657715,
+    "collapse": 0.9915855526924133,
+    "emo_probe": 0.5317324185248714,
+    "subj_probe": NaN
+  },
+  "v18_base_s1_seed42": {
+    "acc": 0.2572898864746094,
+    "collapse": 0.9838139414787292,
+    "emo_probe": 0.5017152658662093,
+    "subj_probe": NaN
+  },
+  "v18_anchor05_s1_seed42": {
+    "acc": 0.28216123580932617,
+    "collapse": 0.9952411651611328,
+    "emo_probe": 0.46226415094339623,
+    "subj_probe": NaN
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "finetune-all_n2_s0_seed42_shot1": {
+    "acc": 0.2647058963775635,
+    "emo_probe": 0.29411765933036804,
+    "subj_probe": 0.0,
+    "sep": 0.4838448464870453,
+    "stab": 0.0
+  },
+  "no-drift_n2_s0_seed42_shot1": {
+    "acc": 0.36764705181121826,
+    "emo_probe": 0.30882352590560913,
+    "subj_probe": 0.0,
+    "sep": 0.5037607550621033,
+    "stab": 0.0
+  },
+  "drift_n2_s0_seed42_shot1": {
+    "acc": 0.3529411852359772,
+    "emo_probe": 0.3529411852359772,
+    "subj_probe": 0.0,
+    "sep": 0.5025086402893066,
+    "stab": 0.022804419199625652
+  },
+  "drift-rep_n2_s0_seed42_shot1": {
+    "acc": 0.3529411852359772,
+    "emo_probe": 0.36764705181121826,
+    "subj_probe": 0.0,
+    "sep": 0.5008915066719055,
+    "stab": 0.009644349416097006
+  },
+  "finetune-all_n2_s0_seed42_shot10": {
+    "acc": 0.3125,
+    "emo_probe": 0.40625,
+    "subj_probe": 0.0,
+    "sep": 0.6154133081436157,
+    "stab": 0.0
+  },
+  "no-drift_n2_s0_seed42_shot10": {
+    "acc": 0.28125,
+    "emo_probe": 0.3125,
+    "subj_probe": 0.0,
+    "sep": 0.6182898879051208,
+    "stab": 0.0
+  },
+  "drift_n2_s0_seed42_shot10": {
+    "acc": 0.3125,
+    "emo_probe": 0.34375,
+    "subj_probe": 0.0,
+    "sep": 0.5772629380226135,
+    "stab": 0.028457164764404297
+  },
+  "drift-rep_n2_s0_seed42_shot10": {
+    "acc": 0.3125,
+    "emo_probe": 0.34375,
+    "subj_probe": 0.0,
+    "sep": 0.576268196105957,
+    "stab": 0.011552015940348307
+  },
+  "finetune-all_n2_s1_seed42_shot1": {
+    "acc": 0.23529411852359772,
+    "emo_probe": 0.4117647111415863,
+    "subj_probe": 0.0,
+    "sep": 0.7166771292686462,
+    "stab": 0.0
+  },
+  "no-drift_n2_s1_seed42_shot1": {
+    "acc": 0.38235294818878174,
+    "emo_probe": 0.4117647111415863,
+    "subj_probe": 0.0,
+    "sep": 0.9800556898117065,
+    "stab": 0.0
+  },
+  "drift_n2_s1_seed42_shot1": {
+    "acc": 0.4117647111415863,
+    "emo_probe": 0.4117647111415863,
+    "subj_probe": 0.0,
+    "sep": 0.9612472057342529,
+    "stab": 0.017722924550374348
+  },
+  "drift-rep_n2_s1_seed42_shot1": {
+    "acc": 0.4117647111415863,
+    "emo_probe": 0.4117647111415863,
+    "subj_probe": 0.0,
+    "sep": 0.9598327875137329,
+    "stab": 0.012921651204427084
+  },
+  "finetune-all_n2_s1_seed42_shot10": {
+    "acc": 0.46875,
+    "emo_probe": 0.3125,
+    "subj_probe": 0.0,
+    "sep": 1.1087675094604492,
+    "stab": 0.0
+  },
+  "no-drift_n2_s1_seed42_shot10": {
+    "acc": 0.40625,
+    "emo_probe": 0.40625,
+    "subj_probe": 0.0,
+    "sep": 0.9440010786056519,
+    "stab": 0.0
+  },
+  "drift_n2_s1_seed42_shot10": {
+    "acc": 0.40625,
+    "emo_probe": 0.40625,
+    "subj_probe": 0.0,
+    "sep": 0.8938234448432922,
+    "stab": 0.0191647211710612
+  },
+  "drift-rep_n2_s1_seed42_shot10": {
+    "acc": 0.40625,
+    "emo_probe": 0.40625,
+    "subj_probe": 0.0,
+    "sep": 0.892291247844696,
+    "stab": 0.011575857798258463
+  }
+}

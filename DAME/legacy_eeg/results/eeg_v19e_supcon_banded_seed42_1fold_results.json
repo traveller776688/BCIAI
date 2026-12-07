@@ -1,0 +1,28 @@
+{
+  "v19_cca_s0_seed42_mutual_driven": {
+    "acc": 0.4583333333333333,
+    "balanced_acc": 0.4583333333333333,
+    "macro_f1": 0.4652423678739468,
+    "best_source_val_bal_acc": 0.625,
+    "epochs_ran": 21,
+    "gate": 0.3000171184539795,
+    "reflux_mag": 0.34375929832458496,
+    "fixedpoint_cos": 0.998453214764595,
+    "water_mode": "driven",
+    "test_subject": 0,
+    "val_subject": 1,
+    "alignment_revision": "direct_dual_balanced_v19b",
+    "train_audit_last_epoch": {
+      "main_ce": 0.44409354196654427,
+      "z_ce": 1.2680422994825575,
+      "centroid": 0.16405490206347573,
+      "separation": 0.5265104108386569,
+      "cross_domain_supcon": 4.496055867936876,
+      "domain_ce": 0.0,
+      "gate_grad": 0.003872308854220642,
+      "water_grad": 0.1440196012457212
+    },
+    "contraction_q": 0.29933643341064453,
+    "precipitation_drive": 0.25097739696502686
+  }
+}

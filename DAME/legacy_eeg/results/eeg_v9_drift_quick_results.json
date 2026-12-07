@@ -1,0 +1,146 @@
+{
+  "v9_drift_quick_noadapt_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.24607330560684204,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 0
+  },
+  "v9_drift_quick_ce-noreg_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.24607330560684204,
+    "alpha": 0.019218578934669495,
+    "delta_norm": 19.58411979675293,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_ce-reg_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.24607330560684204,
+    "alpha": 0.019052183255553246,
+    "delta_norm": 15.179031372070312,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.24607330560684204,
+    "alpha": 0.019388264045119286,
+    "delta_norm": 16.6471004486084,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift-norepel_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.24607330560684204,
+    "alpha": 0.01906524784862995,
+    "delta_norm": 18.330060958862305,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift-fixalpha_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.20593367516994476,
+    "alpha": 1.0,
+    "delta_norm": 11.92970085144043,
+    "n_adapt": 33088
+  },
+  "v9_drift_quick_lora_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.3919382393360138,
+    "n_backbone": 300484,
+    "acc": 0.20593367516994476,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 13312
+  },
+  "v9_drift_quick_finetune-all_n2_s0_seed42_shot5": {
+    "src_before": 0.3919382393360138,
+    "src_after": 0.2650085687637329,
+    "n_backbone": 300484,
+    "acc": 0.28272250294685364,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 300484
+  },
+  "v9_drift_quick_noadapt_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.24520069360733032,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 0
+  },
+  "v9_drift_quick_ce-noreg_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.23909249901771545,
+    "alpha": -0.02008603885769844,
+    "delta_norm": 13.183758735656738,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_ce-reg_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.23560209572315216,
+    "alpha": 0.019851017743349075,
+    "delta_norm": 13.555704116821289,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.23821990191936493,
+    "alpha": 0.019297776743769646,
+    "delta_norm": 10.401935577392578,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift-norepel_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.23472949862480164,
+    "alpha": 0.02005017362535,
+    "delta_norm": 11.47242259979248,
+    "n_adapt": 33089
+  },
+  "v9_drift_quick_drift-fixalpha_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.2478184998035431,
+    "alpha": 1.0,
+    "delta_norm": 6.220902442932129,
+    "n_adapt": 33088
+  },
+  "v9_drift_quick_lora_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27615779638290405,
+    "n_backbone": 300484,
+    "acc": 0.2329842895269394,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 13312
+  },
+  "v9_drift_quick_finetune-all_n2_s1_seed42_shot5": {
+    "src_before": 0.27615779638290405,
+    "src_after": 0.27444252371788025,
+    "n_backbone": 300484,
+    "acc": 0.2853403091430664,
+    "alpha": 0.0,
+    "delta_norm": 0.0,
+    "n_adapt": 300484
+  }
+}

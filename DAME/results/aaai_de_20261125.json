@@ -1,0 +1,259 @@
+{
+  "passed": true,
+  "models": 210,
+  "summary": {
+    "erm": {
+      "accuracy_pct": 62.1875,
+      "subject_std_pct": 9.451403080087722,
+      "worst_subject_pct": 36.5234375,
+      "full_accuracy_pct": 60.95538057742782,
+      "trial_accuracy_pct": 60.277777777777786,
+      "last_epoch_accuracy_pct": 41.276041666666664,
+      "median_best_epoch": 270.0
+    },
+    "dame": {
+      "accuracy_pct": 62.5390625,
+      "subject_std_pct": 10.306678438891375,
+      "worst_subject_pct": 39.6484375,
+      "full_accuracy_pct": 60.90288713910761,
+      "trial_accuracy_pct": 59.16666666666667,
+      "last_epoch_accuracy_pct": 42.916666666666664,
+      "median_best_epoch": 220.0
+    },
+    "zero_feedback": {
+      "accuracy_pct": 63.033854166666664,
+      "subject_std_pct": 11.451036383947658,
+      "worst_subject_pct": 36.5234375,
+      "full_accuracy_pct": 61.75328083989502,
+      "trial_accuracy_pct": 60.833333333333336,
+      "last_epoch_accuracy_pct": 45.611979166666664,
+      "median_best_epoch": 182.0
+    },
+    "dame_align": {
+      "accuracy_pct": 63.489583333333336,
+      "subject_std_pct": 13.161698961492448,
+      "worst_subject_pct": 34.375,
+      "full_accuracy_pct": 63.685039370078734,
+      "trial_accuracy_pct": 61.66666666666666,
+      "last_epoch_accuracy_pct": 47.083333333333336,
+      "median_best_epoch": 316.0
+    },
+    "broyden": {
+      "accuracy_pct": 62.5390625,
+      "subject_std_pct": 11.113081015697597,
+      "worst_subject_pct": 38.671875,
+      "full_accuracy_pct": 61.270341207349084,
+      "trial_accuracy_pct": 60.55555555555555,
+      "last_epoch_accuracy_pct": 46.6015625,
+      "median_best_epoch": 329.0
+    },
+    "broyden_align": {
+      "accuracy_pct": 63.190104166666664,
+      "subject_std_pct": 10.116324434980559,
+      "worst_subject_pct": 40.625,
+      "full_accuracy_pct": 63.2965879265092,
+      "trial_accuracy_pct": 63.05555555555556,
+      "last_epoch_accuracy_pct": 45.0390625,
+      "median_best_epoch": 387.0
+    },
+    "deep": {
+      "accuracy_pct": 63.059895833333336,
+      "subject_std_pct": 10.93398070861133,
+      "worst_subject_pct": 38.671875,
+      "full_accuracy_pct": 62.97112860892388,
+      "trial_accuracy_pct": 62.222222222222214,
+      "last_epoch_accuracy_pct": 43.567708333333336,
+      "median_best_epoch": 379.0
+    },
+    "masked_control": {
+      "accuracy_pct": 63.0859375,
+      "subject_std_pct": 8.475452356259764,
+      "worst_subject_pct": 38.671875,
+      "full_accuracy_pct": 61.343832020997375,
+      "trial_accuracy_pct": 59.444444444444436,
+      "last_epoch_accuracy_pct": 46.848958333333336,
+      "median_best_epoch": 245.0
+    },
+    "irno_ce": {
+      "accuracy_pct": 63.359375,
+      "subject_std_pct": 9.209641951933447,
+      "worst_subject_pct": 41.015625,
+      "full_accuracy_pct": 61.490813648293965,
+      "trial_accuracy_pct": 59.72222222222221,
+      "last_epoch_accuracy_pct": 45.481770833333336,
+      "median_best_epoch": 342.0
+    },
+    "irno_recon": {
+      "accuracy_pct": 64.77864583333333,
+      "subject_std_pct": 8.639104591721377,
+      "worst_subject_pct": 46.484375,
+      "full_accuracy_pct": 62.37270341207349,
+      "trial_accuracy_pct": 61.38888888888889,
+      "last_epoch_accuracy_pct": 44.661458333333336,
+      "median_best_epoch": 315.0
+    },
+    "irno_spectral": {
+      "accuracy_pct": 64.34895833333333,
+      "subject_std_pct": 9.004977133382576,
+      "worst_subject_pct": 47.8515625,
+      "full_accuracy_pct": 62.666666666666664,
+      "trial_accuracy_pct": 60.27777777777778,
+      "last_epoch_accuracy_pct": 46.341145833333336,
+      "median_best_epoch": 396.0
+    },
+    "irno_fixed_ms": {
+      "accuracy_pct": 63.7890625,
+      "subject_std_pct": 7.8163402020156365,
+      "worst_subject_pct": 51.953125,
+      "full_accuracy_pct": 59.51706036745407,
+      "trial_accuracy_pct": 56.1111111111111,
+      "last_epoch_accuracy_pct": 45.885416666666664,
+      "median_best_epoch": 327.0
+    },
+    "irno_adaptive_ms": {
+      "accuracy_pct": 62.239583333333336,
+      "subject_std_pct": 10.881475437825198,
+      "worst_subject_pct": 40.625,
+      "full_accuracy_pct": 59.45406824146982,
+      "trial_accuracy_pct": 58.05555555555555,
+      "last_epoch_accuracy_pct": 39.388020833333336,
+      "median_best_epoch": 265.0
+    },
+    "dmmr": {
+      "accuracy_pct": 71.65364583333333,
+      "subject_std_pct": 9.934443592262589,
+      "worst_subject_pct": 49.8046875,
+      "full_accuracy_pct": 68.745406824147,
+      "trial_accuracy_pct": 65.00000000000001,
+      "last_epoch_accuracy_pct": 45.546875,
+      "median_best_epoch": 185.0
+    }
+  },
+  "comparisons": {
+    "dame_minus_erm": {
+      "mean_pp": 0.3515625,
+      "subjects_positive": 7,
+      "subjects_negative": 8,
+      "exploratory_subject_bootstrap95": [
+        -2.8645833333333335,
+        3.3723958333333335
+      ]
+    },
+    "zero_feedback_minus_dame": {
+      "mean_pp": 0.4947916666666667,
+      "subjects_positive": 7,
+      "subjects_negative": 7,
+      "exploratory_subject_bootstrap95": [
+        -2.734700520833333,
+        3.671875
+      ]
+    },
+    "dame_align_minus_dame": {
+      "mean_pp": 0.9505208333333334,
+      "subjects_positive": 8,
+      "subjects_negative": 7,
+      "exploratory_subject_bootstrap95": [
+        -3.6588541666666665,
+        5.520833333333333
+      ]
+    },
+    "broyden_minus_dame": {
+      "mean_pp": 0.0,
+      "subjects_positive": 6,
+      "subjects_negative": 9,
+      "exploratory_subject_bootstrap95": [
+        -2.8515625,
+        2.7734375
+      ]
+    },
+    "broyden_align_minus_dame_align": {
+      "mean_pp": -0.2994791666666667,
+      "subjects_positive": 10,
+      "subjects_negative": 5,
+      "exploratory_subject_bootstrap95": [
+        -3.8932291666666665,
+        2.6953125
+      ]
+    },
+    "deep_minus_dame": {
+      "mean_pp": 0.5208333333333334,
+      "subjects_positive": 8,
+      "subjects_negative": 7,
+      "exploratory_subject_bootstrap95": [
+        -1.6536458333333333,
+        2.8125
+      ]
+    },
+    "irno_ce_minus_masked_control": {
+      "mean_pp": 0.2734375,
+      "subjects_positive": 7,
+      "subjects_negative": 7,
+      "exploratory_subject_bootstrap95": [
+        -2.7083333333333335,
+        3.0338541666666665
+      ]
+    },
+    "irno_recon_minus_irno_ce": {
+      "mean_pp": 1.4192708333333333,
+      "subjects_positive": 9,
+      "subjects_negative": 6,
+      "exploratory_subject_bootstrap95": [
+        -1.6666666666666667,
+        4.635416666666667
+      ]
+    },
+    "irno_spectral_minus_irno_recon": {
+      "mean_pp": -0.4296875,
+      "subjects_positive": 8,
+      "subjects_negative": 6,
+      "exploratory_subject_bootstrap95": [
+        -2.9557291666666665,
+        1.9921875
+      ]
+    },
+    "irno_fixed_ms_minus_irno_spectral": {
+      "mean_pp": -0.5598958333333334,
+      "subjects_positive": 7,
+      "subjects_negative": 8,
+      "exploratory_subject_bootstrap95": [
+        -4.244791666666667,
+        3.1119791666666665
+      ]
+    },
+    "irno_adaptive_ms_minus_irno_fixed_ms": {
+      "mean_pp": -1.5494791666666667,
+      "subjects_positive": 5,
+      "subjects_negative": 10,
+      "exploratory_subject_bootstrap95": [
+        -4.609375,
+        1.5104166666666667
+      ]
+    },
+    "irno_recon_minus_dame": {
+      "mean_pp": 2.2395833333333335,
+      "subjects_positive": 8,
+      "subjects_negative": 7,
+      "exploratory_subject_bootstrap95": [
+        -2.1744791666666665,
+        6.640625
+      ]
+    },
+    "irno_recon_minus_dmmr": {
+      "mean_pp": -6.875,
+      "subjects_positive": 2,
+      "subjects_negative": 13,
+      "exploratory_subject_bootstrap95": [
+        -10.455729166666666,
+        -2.9557291666666665
+      ]
+    }
+  },
+  "limitations": [
+    "One seed3",
+    "Target statistics and target-label checkpoint selection; not strict source-only DG",
+    "DMMR has400extra source-pretraining epochs; documented RNG deviations",
+    "Exploratory multiple comparisons, unadjusted intervals",
+    "Original-map ABP-LSTM core, not full v6; not emotion forecasting"
+  ],
+  "source_audit_sha256": "6d4cde6f3923a922142eda1c0674ea27528ee5350a99f3f194fb8ea44141f978"
+}

@@ -1,0 +1,182 @@
+{
+  "v11a_dame_society_v2_dame-society_n15_s0_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.046448081731796265
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s0_seed42": {
+    "acc": 0.3888888955116272,
+    "mem_norm": 0.06898947805166245
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s0_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.0945904552936554
+  },
+  "v11a_dame_society_v2_dame-society_n15_s1_seed42": {
+    "acc": 0.5555555820465088,
+    "mem_norm": 0.04745757579803467
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s1_seed42": {
+    "acc": 0.5555555820465088,
+    "mem_norm": 0.06228732690215111
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s1_seed42": {
+    "acc": 0.5972222089767456,
+    "mem_norm": 0.09686097502708435
+  },
+  "v11a_dame_society_v2_dame-society_n15_s2_seed42": {
+    "acc": 0.375,
+    "mem_norm": 0.04673980548977852
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s2_seed42": {
+    "acc": 0.3611111044883728,
+    "mem_norm": 0.06798940896987915
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s2_seed42": {
+    "acc": 0.5138888955116272,
+    "mem_norm": 0.09223508089780807
+  },
+  "v11a_dame_society_v2_dame-society_n15_s3_seed42": {
+    "acc": 0.5277777910232544,
+    "mem_norm": 0.047333475202322006
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s3_seed42": {
+    "acc": 0.5694444179534912,
+    "mem_norm": 0.06665218621492386
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s3_seed42": {
+    "acc": 0.5972222089767456,
+    "mem_norm": 0.09577406197786331
+  },
+  "v11a_dame_society_v2_dame-society_n15_s4_seed42": {
+    "acc": 0.5,
+    "mem_norm": 0.050114504992961884
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s4_seed42": {
+    "acc": 0.4861111044883728,
+    "mem_norm": 0.07389812171459198
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s4_seed42": {
+    "acc": 0.4583333432674408,
+    "mem_norm": 0.10142118483781815
+  },
+  "v11a_dame_society_v2_dame-society_n15_s5_seed42": {
+    "acc": 0.4583333432674408,
+    "mem_norm": 0.05058708414435387
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s5_seed42": {
+    "acc": 0.4861111044883728,
+    "mem_norm": 0.0676790326833725
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s5_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.0931609570980072
+  },
+  "v11a_dame_society_v2_dame-society_n15_s6_seed42": {
+    "acc": 0.7083333134651184,
+    "mem_norm": 0.04629083722829819
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s6_seed42": {
+    "acc": 0.6666666865348816,
+    "mem_norm": 0.06570382416248322
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s6_seed42": {
+    "acc": 0.6666666865348816,
+    "mem_norm": 0.09681989252567291
+  },
+  "v11a_dame_society_v2_dame-society_n15_s7_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.04332664608955383
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s7_seed42": {
+    "acc": 0.3472222089767456,
+    "mem_norm": 0.06161726266145706
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s7_seed42": {
+    "acc": 0.4027777910232544,
+    "mem_norm": 0.09263485670089722
+  },
+  "v11a_dame_society_v2_dame-society_n15_s8_seed42": {
+    "acc": 0.4444444477558136,
+    "mem_norm": 0.04706965759396553
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s8_seed42": {
+    "acc": 0.4166666567325592,
+    "mem_norm": 0.06473110616207123
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s8_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.09878680855035782
+  },
+  "v11a_dame_society_v2_dame-society_n15_s9_seed42": {
+    "acc": 0.5138888955116272,
+    "mem_norm": 0.04343198984861374
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s9_seed42": {
+    "acc": 0.4722222089767456,
+    "mem_norm": 0.0739002376794815
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s9_seed42": {
+    "acc": 0.4861111044883728,
+    "mem_norm": 0.09319482743740082
+  },
+  "v11a_dame_society_v2_dame-society_n15_s10_seed42": {
+    "acc": 0.3055555522441864,
+    "mem_norm": 0.05011111497879028
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s10_seed42": {
+    "acc": 0.25,
+    "mem_norm": 0.06292496621608734
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s10_seed42": {
+    "acc": 0.3611111044883728,
+    "mem_norm": 0.09590350836515427
+  },
+  "v11a_dame_society_v2_dame-society_n15_s11_seed42": {
+    "acc": 0.5277777910232544,
+    "mem_norm": 0.043927181512117386
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s11_seed42": {
+    "acc": 0.4861111044883728,
+    "mem_norm": 0.059503793716430664
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s11_seed42": {
+    "acc": 0.4722222089767456,
+    "mem_norm": 0.0919535830616951
+  },
+  "v11a_dame_society_v2_dame-society_n15_s12_seed42": {
+    "acc": 0.3888888955116272,
+    "mem_norm": 0.049521856009960175
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s12_seed42": {
+    "acc": 0.4305555522441864,
+    "mem_norm": 0.07026272267103195
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s12_seed42": {
+    "acc": 0.4583333432674408,
+    "mem_norm": 0.08866578340530396
+  },
+  "v11a_dame_society_v2_dame-society_n15_s13_seed42": {
+    "acc": 0.5277777910232544,
+    "mem_norm": 0.044756267219781876
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s13_seed42": {
+    "acc": 0.5138888955116272,
+    "mem_norm": 0.06475936621427536
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s13_seed42": {
+    "acc": 0.4861111044883728,
+    "mem_norm": 0.09299218654632568
+  },
+  "v11a_dame_society_v2_dame-society_n15_s14_seed42": {
+    "acc": 0.5555555820465088,
+    "mem_norm": 0.04453318566083908
+  },
+  "v11a_dame_society_v2_dame-soc-nocomm_n15_s14_seed42": {
+    "acc": 0.6111111044883728,
+    "mem_norm": 0.06370078027248383
+  },
+  "v11a_dame_society_v2_dame-soc-nomem_n15_s14_seed42": {
+    "acc": 0.5833333134651184,
+    "mem_norm": 0.09513163566589355
+  }
+}

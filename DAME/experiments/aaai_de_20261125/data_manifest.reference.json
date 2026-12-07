@@ -1,0 +1,168 @@
+{
+  "dataset": "SEED-IV",
+  "session": 1,
+  "classes": 4,
+  "feature": "de_LDS",
+  "channels": 62,
+  "bands": 5,
+  "time_steps": 10,
+  "stride": 1,
+  "trial_boundaries_respected": true,
+  "official_revision": "5fd5e6ebf1a14d7afa1c07213a71aa97980b5b8b",
+  "files": [
+    {
+      "subject": 10,
+      "file": "subject_10.npz",
+      "sha256": "798f1958bc747e0365e4cec82353c9f238454f019822940fd7b839c63b59fc6c",
+      "original_file": "10_20151014.mat",
+      "original_sha256": "ed9d5d6938e7dcbc2fc8a687c3f31f68f934102c68fb7333df9240b47d4496d1",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 11,
+      "file": "subject_11.npz",
+      "sha256": "f2b07652d4bb0dd39038c58eddc79b62fa2ba63ebec7a120ddf5f138d4ef7176",
+      "original_file": "11_20150916.mat",
+      "original_sha256": "77ac3dd4c210376014378f1faacba19df540db46fbeac9d6c283b93f630dc973",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 12,
+      "file": "subject_12.npz",
+      "sha256": "a3709950fbff7b340a7ce8d0f196f3c512fd860dd0d6b36498b84ce4e71ff495",
+      "original_file": "12_20150725.mat",
+      "original_sha256": "4ea077f83eb9ad29bc264a9964188eebfbb68515e9970cc80e6df8d62e946f37",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 13,
+      "file": "subject_13.npz",
+      "sha256": "c325c89ea5acece8ea6d061696758dd22e4d080c75958e09e659c2fadfcbf346",
+      "original_file": "13_20151115.mat",
+      "original_sha256": "1152be66f6872d94e33698ccdf4a21de987042063a9d874347e7dd8097a2b596",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 14,
+      "file": "subject_14.npz",
+      "sha256": "52b6cef5414f1434b9c26d00c94262f3e8fb45b14ba885f4836f9f09477fd679",
+      "original_file": "14_20151205.mat",
+      "original_sha256": "021d65658f6771260cb9bfd157adba435271be069208bf0a1c361b2cb5b424fc",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 15,
+      "file": "subject_15.npz",
+      "sha256": "c5bc8619c929580b00852656620c14727a8741ab4ca0024252be22bc2dcf2a63",
+      "original_file": "15_20150508.mat",
+      "original_sha256": "386c7f40cafa08cf036803db6f51196fb6605f33cf602b52f60278e7a3a6efd7",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 1,
+      "file": "subject_01.npz",
+      "sha256": "bb7b97283e24d7cc1441be2147f174ebc471ac5ae4177a371fba9a41697b42ae",
+      "original_file": "1_20160518.mat",
+      "original_sha256": "0c65161c6b064276c855b1774e8a21d0e9ecf1162d1202a7c89dad9c30b19b70",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 2,
+      "file": "subject_02.npz",
+      "sha256": "d37f12529dac9b1a17e72170dce0af89fe3345b374f169ea575a8ec26b9d05d6",
+      "original_file": "2_20150915.mat",
+      "original_sha256": "4dca32415a811e05879483264376bd271104c84e0645f5918b5f7749190d4cb5",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 3,
+      "file": "subject_03.npz",
+      "sha256": "c3e243293db959a6c766eaa39d72a9df83dc11be6dea089e97c689dad4052048",
+      "original_file": "3_20150919.mat",
+      "original_sha256": "d0dbe0d71cc23a97f1b085d30fb48d8bfeb2fc83695993d213ada24fe5f017d2",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 4,
+      "file": "subject_04.npz",
+      "sha256": "af218aa14db0b6d1ee87a9aa5092987640e9842cabb40785d38a5792e15de3f7",
+      "original_file": "4_20151111.mat",
+      "original_sha256": "0328c0692db9de50020f814dfbfaca2bd7b057692ae4d5b4ad01b45af89ac56a",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 5,
+      "file": "subject_05.npz",
+      "sha256": "214790a322aa66076fe7ee412c965f7284a83915b6c19d62a8a4511316ad73ec",
+      "original_file": "5_20160406.mat",
+      "original_sha256": "29698179d0cc91855c088b8da66391af0e1add5a22d3da111237a58cededc4cd",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 6,
+      "file": "subject_06.npz",
+      "sha256": "262d35e39a4b1753e7f2874bffdb2a9d8fab109dca0ffbb8355dfbad6d844589",
+      "original_file": "6_20150507.mat",
+      "original_sha256": "a9d9a9d9799368081ac88a64bff1ba3ad15e18558eae5aa15cd7f41c6b0f6807",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 7,
+      "file": "subject_07.npz",
+      "sha256": "c33c34ce872a0c028e35a7dd6872fbf1219aa148e8505670f7e38da453da9fb0",
+      "original_file": "7_20150715.mat",
+      "original_sha256": "d10a2fc9a4f903de7b9e9a315edf2d5b3aefa2439a4b3ffef055e2c92d67f464",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 8,
+      "file": "subject_08.npz",
+      "sha256": "983faf51fc571214d0681f7893edeb52135f3c7ea2be67aa2f6ae68ef3b6d12a",
+      "original_file": "8_20151103.mat",
+      "original_sha256": "5a120a990562da21275081c66b3a404b2ad2c6eb39dc0af9e36e8a73f0e6c4c6",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    },
+    {
+      "subject": 9,
+      "file": "subject_09.npz",
+      "sha256": "c079f7295dcc032eb4f80d50b6624328c21dff727258124eda485ca7032684a9",
+      "original_file": "9_20151028.mat",
+      "original_sha256": "8ba4f90b30920990b71112bba387217eaa79179b92909f42cbd2f33235234947",
+      "frames": 851,
+      "windows": 635,
+      "test_retained": 512
+    }
+  ],
+  "normalization": "Official per-subject float32 MinMax over all windows independently at each time-position and feature, INCLUDING target subject; labels unused",
+  "normalization_guard": "Constant-range coordinates map to zero; official unguarded output checked for finiteness before training",
+  "sample_unit": "Overlapping DE feature windows; physical frame duration not yet independently verified; not raw EEG frequency spectrum",
+  "evaluation": "Official drop_last=True batch256, target-best epoch; full-window and equal-trial secondary metrics also saved"
+}

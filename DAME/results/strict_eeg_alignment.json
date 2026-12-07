@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "models_verified": 180,
+  "summary": {
+    "endpoint": {
+      "accuracy_pct": 36.82098765432099,
+      "worst_subject_pct": 22.685185185185187,
+      "ce": 1.415232815559184,
+      "mean_residual4": 0.0003077523940590589,
+      "source_geometry": {
+        "source_within_class_subject_scatter": 0.2711736011836264,
+        "source_class_separation_penalty": 0.3052817997833093,
+        "heldout_source_sameclass_distance": 0.43619026574823594
+      }
+    },
+    "endpoint_align": {
+      "accuracy_pct": 37.00617283950617,
+      "worst_subject_pct": 21.75925925925926,
+      "ce": 1.4094951035362406,
+      "mean_residual4": 0.0003059269969783587,
+      "source_geometry": {
+        "source_within_class_subject_scatter": 0.1290894028213289,
+        "source_class_separation_penalty": 0.498460524280866,
+        "heldout_source_sameclass_distance": 0.2652938129173385
+      }
+    },
+    "broyden": {
+      "accuracy_pct": 36.79012345679012,
+      "worst_subject_pct": 22.685185185185187,
+      "ce": 1.4156199709586723,
+      "mean_residual4": 6.53789510407263e-06,
+      "source_geometry": {
+        "source_within_class_subject_scatter": 0.2711956040726768,
+        "source_class_separation_penalty": 0.3052867420017719,
+        "heldout_source_sameclass_distance": 0.43625017636352115
+      }
+    },
+    "broyden_align": {
+      "accuracy_pct": 37.03703703703704,
+      "worst_subject_pct": 21.75925925925926,
+      "ce": 1.409522337928065,
+      "mean_residual4": 5.92274506669494e-06,
+      "source_geometry": {
+        "source_within_class_subject_scatter": 0.12909764183892145,
+        "source_class_separation_penalty": 0.4984639016290506,
+        "heldout_source_sameclass_distance": 0.26529847383499144
+      }
+    }
+  },
+  "comparisons": {
+    "endpoint_align_minus_endpoint": {
+      "mean_pp": 0.18518518518518498,
+      "subjects_positive": 6,
+      "exploratory_subject_bootstrap95": [
+        -0.5555555555555556,
+        0.95679012345679
+      ]
+    },
+    "broyden_minus_endpoint": {
+      "mean_pp": -0.030864197530864213,
+      "subjects_positive": 0,
+      "exploratory_subject_bootstrap95": [
+        -0.09259259259259263,
+        0.0
+      ]
+    },
+    "broyden_align_minus_endpoint": {
+      "mean_pp": 0.21604938271604915,
+      "subjects_positive": 6,
+      "exploratory_subject_bootstrap95": [
+        -0.5246913580246917,
+        0.9876543209876544
+      ]
+    }
+  },
+  "caveat": "Minimal DE-feature core study, not full v6; exploratory static four-class LOSO, not future emotion forecasting; fixed alignment weights .05/.05",
+  "source_audit_sha256": "c66a9f7f78d615182466d4afa41e3e04f220022538b9084e5dadd5765ad60e10"
+}
