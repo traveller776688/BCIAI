@@ -6,5 +6,6 @@
   "prepared_subjects": 15,
   "prepared_windows": 9525,
   "all_15_prepared_data_hashes_match_frozen_reference": true,
-  "training_rerun_for_publication": false
+  "training_rerun_for_publication": false,
+  "git_staged_frozen_sources_hash_verified": 226
 }

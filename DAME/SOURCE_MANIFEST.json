@@ -905,10 +905,6 @@
     {
       "path": "legacy_eeg/docs/experiment_journal_v21.md",
       "sha256": "27fb3f57c78a5d4fe80cdb0d42351852259677c490f7559afc5b60ae6ed1bc18"
-    },
-    {
-      "path": "legacy_eeg/docs/四大项目全景_20260913.md",
-      "sha256": "ac22c1bb8ecff69f9b9cc5811186676a35bac4d1154a426b60e8fb66d89e4bfe"
     }
   ],
   "third_party": "DMMR dependencies downloaded on demand, not committed",
